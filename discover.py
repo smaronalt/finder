@@ -398,15 +398,41 @@ def export(reg, new_domains, failed_now):
     save_json(DATA / "non_shopify_candidates.json", [{k: r[k] for k in PUBLIC} for r in recs if r["status"] == "non_shopify_candidate"])
 
 
-def notify(new_approved):
-    hook = os.getenv("DISCOVERY_WEBHOOK_URL", "").strip()
-    if not (hook and new_approved):
-        return
-    lines = [f"- {r['store_name']} ({r['domain']}): {r['pokemon_product_count']} Pokemon items" for r in new_approved[:15]]
+def _post(hook, content):
     try:
-        requests.post(hook, json={"username": "PKMN Discovery", "content": "**New retailers added to the bot:**\n" + "\n".join(lines)}, timeout=20)
-    except requests.RequestException as e:
+        r = requests.post(hook, json={"username": "PKMN Discovery", "content": content}, timeout=20)
+        if r.status_code == 429:
+            time.sleep(min(float(r.json().get("retry_after", 2)), 30))
+            requests.post(hook, json={"username": "PKMN Discovery", "content": content}, timeout=20)
+    except (requests.RequestException, ValueError) as e:
         print(f"webhook failed: {e}")
+
+
+def notify(new_approved, new_pending, new_nonshop, summary):
+    """Post new finds to Discord (DISCOVERY_WEBHOOK_URL). Silent when a run finds nothing new."""
+    hook = os.getenv("DISCOVERY_WEBHOOK_URL", "").strip()
+    if not hook or not (new_approved or new_pending or new_nonshop):
+        return
+    def line(r):
+        return f"- {r['store_name']} <{r['base_url']}> | {r['pokemon_product_count']} Pokemon items | {r['currency'] or 'currency?'} | via {r['discovery_source']}"
+    blocks = []
+    if new_approved:
+        blocks.append("**Added to the bot (approved):**\n" + "\n".join(line(r) for r in new_approved))
+        paste = "\n".join(f'    "{r["base_url"]}",' for r in new_approved)
+        blocks.append("Paste into SHOPIFY_STORES if you manage the list by hand:\n```\n" + paste + "\n```")
+    if new_pending:
+        blocks.append("**Needs review (not added; usually non-USD):**\n" + "\n".join(line(r) for r in new_pending))
+    if new_nonshop:
+        blocks.append("**Possible non-Shopify retailers (future integration):**\n" + "\n".join(line(r) for r in new_nonshop))
+    blocks.append(summary)
+    msg = ""
+    for b in blocks:                      # Discord limit is 2000 chars per message
+        for chunk in [b[i:i + 1800] for i in range(0, len(b), 1800)]:
+            if len(msg) + len(chunk) + 2 > 1900:
+                _post(hook, msg); time.sleep(1); msg = ""
+            msg += chunk + "\n\n"
+    if msg.strip():
+        _post(hook, msg)
 
 
 # ---- main ---------------------------------------------------------------------------------
@@ -427,7 +453,7 @@ def run():
     due = [d for d, r in reg.items() if (r.get("next_check") or "") <= today()][:MAX_RECHECK_PER_RUN]
     queue = [(d, s, None) for d, s in list(cands.items())[:MAX_TEST_PER_RUN]] + [(d, reg[d]["discovery_source"], reg[d]) for d in due]
 
-    new_domains, new_approved = [], []
+    new_domains, new_approved, new_pending, new_nonshop = [], [], [], []
     for domain, source, prev in queue:
         if time.time() > deadline:
             print("time budget reached; remaining candidates wait for the next run")
@@ -441,12 +467,17 @@ def run():
             new_domains.append({k: rec[k] for k in PUBLIC})
         if rec["status"] == "approved" and was != "approved":
             new_approved.append(rec)
+        elif rec["status"] == "pending" and was != "pending":
+            new_pending.append(rec)
+        elif rec["status"] == "non_shopify_candidate" and was != "non_shopify_candidate":
+            new_nonshop.append(rec)
     state["last_run"] = now_iso()
     save_json(DATA / "state.json", state)
     export(reg, new_domains, [])
-    notify(new_approved)
     approved_n = sum(1 for r in reg.values() if r["status"] == "approved")
-    print(f"done: tested {len(new_domains)} new, {len(new_approved)} newly approved, {approved_n} approved total, registry {len(reg)}")
+    summary = f"Run summary: {len(new_domains)} new domains tested, {len(new_approved)} approved, {approved_n} approved total, {len(reg)} in registry."
+    notify(new_approved, new_pending, new_nonshop, summary)
+    print("done: " + summary)
 
 
 def set_status(domain, status):
