@@ -36,12 +36,39 @@
   "discovery_source": "search"
  },
  {
+  "domain": "thepeoplescardshop.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:06:55+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "thecardshopfinder.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:05:52+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tfecardandgames.com",
   "http_status": null,
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
   "last_checked": "2026-12-11T06:37:21+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tekoscards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:06:40+00:00",
   "discovery_source": "search"
  },
  {
@@ -60,6 +87,15 @@
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-11T08:20:07+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgdropradar.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:05:50+00:00",
   "discovery_source": "search"
  },
  {
@@ -133,6 +169,33 @@
   "failures": 0,
   "last_checked": "2026-12-11T08:19:41+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "punkashcards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:06:17+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "prodigygames.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:07:07+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "postcalc.usps.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:07:45+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "pokezenbox.com",
@@ -240,6 +303,24 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-11T06:30:50+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "misprint.com",
+  "http_status": 429,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:06:06+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "miniaturemarket.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:06:51+00:00",
   "discovery_source": "search"
  },
  {
@@ -360,6 +441,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "forgeandfiregaming.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:07:25+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "ext.stoqapp.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:07:56+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "dacardworld.com",
   "http_status": 403,
   "status": "blocked",
@@ -405,6 +504,33 @@
   "discovery_source": "search"
  },
  {
+  "domain": "cdtcgshop.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:06:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cdn.jsdelivr.net",
+  "http_status": 400,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:07:37+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "cdn.ecomposer.app",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:07:33+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "cardnexus.com",
   "http_status": 403,
   "status": "blocked",
@@ -421,6 +547,33 @@
   "failures": 0,
   "last_checked": "2026-12-11T06:38:53+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "buylist.sortswift.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:07:29+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "bulbapedia.bulbagarden.net",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:06:26+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "bsky.app",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T14:07:41+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "appsolve.io",
