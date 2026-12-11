@@ -49,8 +49,47 @@
    "runs": 1,
    "new_domains": 0,
    "last_run": "2026-12-11T06:17:37+00:00"
+  },
+  "Raging Surf pokemon box buy": {
+   "runs": 1,
+   "new_domains": 7,
+   "last_run": "2026-12-11T06:27:38+00:00"
+  },
+  "Paldean Fates pokemon sealed in stock": {
+   "runs": 1,
+   "new_domains": 10,
+   "last_run": "2026-12-11T06:27:40+00:00"
+  },
+  "Shiny Treasure ex japanese booster box": {
+   "runs": 1,
+   "new_domains": 9,
+   "last_run": "2026-12-11T06:27:41+00:00"
+  },
+  "Cyber Judge japanese booster box": {
+   "runs": 1,
+   "new_domains": 10,
+   "last_run": "2026-12-11T06:27:43+00:00"
+  },
+  "japanese pokemon card imports store": {
+   "runs": 1,
+   "new_domains": 14,
+   "last_run": "2026-12-11T06:27:45+00:00"
+  },
+  "Ancient Roar japanese pokemon sealed shop": {
+   "runs": 1,
+   "new_domains": 4,
+   "last_run": "2026-12-11T06:27:46+00:00"
+  },
+  "Wild Force japanese pokemon sealed shop": {
+   "runs": 1,
+   "new_domains": 3,
+   "last_run": "2026-12-11T06:27:48+00:00"
   }
  },
  "crawled": {},
- "last_run": "2026-12-11T06:17:37+00:00"
+ "last_run": "2026-12-11T06:31:17+00:00",
+ "search_usage": {
+  "month": "2026-12",
+  "count": 7
+ }
 }

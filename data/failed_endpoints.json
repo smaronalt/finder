@@ -1,1 +1,155 @@
-[]
+[
+ {
+  "domain": "tcgwatchtower.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:28:57+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "skylinetcg.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:29:15+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "sealedtcgjapanesebooster.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:28:01+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "samuraiswordtokyo.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:31:11+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "riftcompare.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:28:30+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokezenbox.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:28:05+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokepoketrading.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:31:07+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokemonscenter.us.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:28:20+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokeinvest.io",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:28:47+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "plazajapan.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:27:54+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "monmasterstcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:30:50+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "mghcollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:29:32+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "kitakamicards.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:29:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "ichiba-japan.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:27:56+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "fujicardshop.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:27:50+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "coolstuffinc.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:28:51+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cardnexus.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-11T06:28:53+00:00",
+  "discovery_source": "search"
+ }
+]
