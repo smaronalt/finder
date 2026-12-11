@@ -119,17 +119,56 @@
    "runs": 1,
    "new_domains": 3,
    "last_run": "2026-12-11T06:36:10+00:00"
+  },
+  "pokemon elite trainer box in stock online": {
+   "runs": 1,
+   "new_domains": 1,
+   "last_run": "2026-12-11T08:19:18+00:00"
+  },
+  "Triplet Beat japanese pokemon sealed shop": {
+   "runs": 1,
+   "new_domains": 2,
+   "last_run": "2026-12-11T08:19:20+00:00"
+  },
+  "Prismatic Evolutions pokemon sealed in stock": {
+   "runs": 1,
+   "new_domains": 3,
+   "last_run": "2026-12-11T08:19:21+00:00"
+  },
+  "Cyber Judge japanese pokemon sealed shop": {
+   "runs": 1,
+   "new_domains": 2,
+   "last_run": "2026-12-11T08:19:23+00:00"
+  },
+  "japanese pokemon cards sealed shop": {
+   "runs": 1,
+   "new_domains": 9,
+   "last_run": "2026-12-11T08:19:25+00:00"
+  },
+  "Crown Zenith pokemon sealed in stock": {
+   "runs": 1,
+   "new_domains": 4,
+   "last_run": "2026-12-11T08:19:27+00:00"
+  },
+  "Terastal Festival ex japanese pokemon sealed shop": {
+   "runs": 1,
+   "new_domains": 4,
+   "last_run": "2026-12-11T08:19:28+00:00"
   }
  },
  "crawled": {
   "blackwolfcollectibles.com": "2026-12-11T06:36:13+00:00",
   "bleeckertrading.com": "2026-12-11T06:36:15+00:00",
   "collectorstore.com": "2026-12-11T06:36:17+00:00",
-  "common-lands.com": "2026-12-11T06:36:20+00:00"
+  "common-lands.com": "2026-12-11T06:36:20+00:00",
+  "763collectibles.com": "2026-12-11T08:19:31+00:00",
+  "allpoketcg.com": "2026-12-11T08:19:33+00:00",
+  "couyoncollectibles.com": "2026-12-11T08:19:35+00:00",
+  "cravecollect.com": "2026-12-11T08:19:37+00:00"
  },
- "last_run": "2026-12-11T06:39:24+00:00",
+ "last_run": "2026-12-11T08:21:49+00:00",
  "search_usage": {
   "month": "2026-12",
-  "count": 14
+  "count": 21
  }
 }

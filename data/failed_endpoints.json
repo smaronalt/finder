@@ -1,5 +1,23 @@
 [
  {
+  "domain": "whatnot.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:20:15+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "unitedcardexchange.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:20:05+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tradingcardmint.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -33,6 +51,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-11T06:28:57+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgindex.io",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:20:07+00:00",
   "discovery_source": "search"
  },
  {
@@ -90,12 +117,39 @@
   "discovery_source": "search"
  },
  {
+  "domain": "retreatcost.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:20:53+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "rarecandy.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:19:41+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokezenbox.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-11T06:28:05+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokestoredirect.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:20:30+00:00",
   "discovery_source": "search"
  },
  {
@@ -123,6 +177,15 @@
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-11T06:28:20+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokemonpricing.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:21:24+00:00",
   "discovery_source": "search"
  },
  {
@@ -198,6 +261,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "linktr.ee",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:21:49+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "legiontcg.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -222,6 +294,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-11T06:29:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "japanesetcgboosterbox.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:20:11+00:00",
   "discovery_source": "search"
  },
  {
@@ -270,6 +351,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "fudakura.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:20:20+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "dacardworld.com",
   "http_status": 403,
   "status": "blocked",
@@ -294,6 +384,24 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-11T06:28:51+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "collectorscache.crystalcommerce.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:21:10+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "collectorscache.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-11T08:21:20+00:00",
   "discovery_source": "search"
  },
  {
