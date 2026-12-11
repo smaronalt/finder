@@ -84,12 +84,52 @@
    "runs": 1,
    "new_domains": 3,
    "last_run": "2026-12-11T06:27:48+00:00"
+  },
+  "Triplet Beat pokemon box buy": {
+   "runs": 1,
+   "new_domains": 2,
+   "last_run": "2026-12-11T06:36:00+00:00"
+  },
+  "Ancient Roar japanese booster box": {
+   "runs": 1,
+   "new_domains": 4,
+   "last_run": "2026-12-11T06:36:02+00:00"
+  },
+  "Terastal Festival ex pokemon box buy": {
+   "runs": 1,
+   "new_domains": 2,
+   "last_run": "2026-12-11T06:36:04+00:00"
+  },
+  "Battle Partners pokemon box buy": {
+   "runs": 1,
+   "new_domains": 3,
+   "last_run": "2026-12-11T06:36:05+00:00"
+  },
+  "tcg singles and sealed online store pokemon magic yugioh": {
+   "runs": 1,
+   "new_domains": 13,
+   "last_run": "2026-12-11T06:36:07+00:00"
+  },
+  "Paradox Rift booster box": {
+   "runs": 1,
+   "new_domains": 6,
+   "last_run": "2026-12-11T06:36:09+00:00"
+  },
+  "Super Electric Breaker japanese pokemon sealed shop": {
+   "runs": 1,
+   "new_domains": 3,
+   "last_run": "2026-12-11T06:36:10+00:00"
   }
  },
- "crawled": {},
- "last_run": "2026-12-11T06:31:17+00:00",
+ "crawled": {
+  "blackwolfcollectibles.com": "2026-12-11T06:36:13+00:00",
+  "bleeckertrading.com": "2026-12-11T06:36:15+00:00",
+  "collectorstore.com": "2026-12-11T06:36:17+00:00",
+  "common-lands.com": "2026-12-11T06:36:20+00:00"
+ },
+ "last_run": "2026-12-11T06:39:24+00:00",
  "search_usage": {
   "month": "2026-12",
-  "count": 7
+  "count": 14
  }
 }
