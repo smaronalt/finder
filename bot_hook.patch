@@ -1,0 +1,26 @@
+diff --git a/bot.py b/bot.py
+index a2a352c..0fa92de 100644
+--- a/bot.py
++++ b/bot.py
+@@ -26,6 +26,21 @@ SHOPIFY_STORES = [  # store root or /collections/<handle> URL; must serve /produ
+     "https://tcg-stadium.com",
+     "https://collectorstore.com",
+ ]
++def _load_discovered():  # stores found by discover.py (data/approved_stores.json); no-op if the file is missing
++    try:
++        urls = json.loads(Path(__file__).with_name("data").joinpath("approved_stores.json").read_text())
++    except Exception:
++        return
++    have = {urlparse(u).netloc.removeprefix("www.") for u in SHOPIFY_STORES}
++    for u in urls:
++        h = urlparse(u).netloc.removeprefix("www.")
++        if h not in have:
++            SHOPIFY_STORES.append(u)
++            have.add(h)
++
++
++_load_discovered()
++
+ EBAY_QUERIES = ["pokemon elite trainer box", "pokemon booster"]
+ LIMITS = {"etb": 64.0, "bundle": 27.0, "pack": 4.0, "box": 155.0}
+ RESALE = {**LIMITS, "etb": 38.0}  # eBay: item + shipping
