@@ -29,10 +29,11 @@ BOT_FILE = ROOT / "bot.py"
 # ---- tunables (env overrides) -------------------------------------------------------------
 def _i(name, default): return int(os.getenv(name, default))
 
-QUERIES_PER_RUN = _i("DISCOVERY_QUERIES_PER_RUN", 10)
+QUERIES_PER_RUN = _i("DISCOVERY_QUERIES_PER_RUN", 7)
 MAX_TEST_PER_RUN = _i("DISCOVERY_MAX_TEST", 40)       # new domains tested per run
 MAX_RECHECK_PER_RUN = _i("DISCOVERY_MAX_RECHECK", 10)
 CRAWL_PER_RUN = _i("DISCOVERY_CRAWL_PER_RUN", 4)      # known stores whose outbound links are scanned
+MONTHLY_SEARCH_CAP = _i("DISCOVERY_MONTHLY_SEARCH_CAP", 900)  # Brave free tier = 1000/month; stop before it
 MAX_APPROVED = _i("DISCOVERY_MAX_APPROVED", 40)       # cap on discovered stores handed to the bot
 RUN_BUDGET_SEC = _i("DISCOVERY_BUDGET_SEC", 780)
 MIN_POKEMON_PRODUCTS = _i("DISCOVERY_MIN_POKEMON", 5)
@@ -246,9 +247,17 @@ def gather_candidates(http, state, known, deadline):
     for d in read_lines(DATA / "manual_domains.txt"):
         offer(norm_domain(d), "manual")
 
+    month = date.today().strftime("%Y-%m")
+    usage = state.setdefault("search_usage", {})
+    if "month" not in usage or usage["month"] != month:
+        usage.clear(); usage.update(month=month, count=0)
     for q in pick_queries(state, QUERIES_PER_RUN):
         if time.time() > deadline:
             break
+        if usage["count"] >= MONTHLY_SEARCH_CAP:
+            print(f"monthly search cap reached ({usage['count']}); skipping search this run")
+            break
+        usage["count"] += 1
         st = state["queries"].setdefault(q, {"runs": 0, "new_domains": 0, "last_run": now_iso()})
         before = len(cands)
         for u in search(http, q, st["runs"] % 5):   # go one result page deeper each time a query is reused
