@@ -81,6 +81,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "play.cookieruntcg.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-12T19:43:09+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "parlae.io",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-12T19:41:18+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pandarator.com",
   "http_status": null,
   "status": "rejected",
@@ -108,6 +126,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "loriscollectables.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-12T19:41:38+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "lagamingtcg.com",
   "http_status": null,
   "status": "rejected",
@@ -126,6 +153,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "fredswestsidepharmacy.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-12T19:43:09+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "destiny-games.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -135,12 +171,39 @@
   "discovery_source": "search"
  },
  {
+  "domain": "chasesociety.com",
+  "http_status": 429,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-12T19:41:28+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "cardtrack.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-12T13:49:02+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cardnallgaming.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-12T19:43:04+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "blowoutcards.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-12T19:42:18+00:00",
   "discovery_source": "search"
  },
  {
