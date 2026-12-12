@@ -9,6 +9,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tr.securification.ai",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-12T13:50:20+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "thegreatvault.com",
   "http_status": null,
   "status": "rejected",
@@ -45,6 +54,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "shinycardshop.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-12T13:48:22+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "raekotcg.com",
   "http_status": 404,
   "status": "rejected",
@@ -72,6 +90,33 @@
   "discovery_source": "search"
  },
  {
+  "domain": "nobulkcards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-12T13:49:44+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "midwestcards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-12T13:48:45+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "lagamingtcg.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-12T13:48:58+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "johnsentertainment.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
@@ -88,6 +133,33 @@
   "failures": 0,
   "last_checked": "2026-12-12T08:05:10+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "cardtrack.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-12T13:49:02+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "beacons.ai",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-12T13:50:22+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "account.magicdragonusa.com",
+  "http_status": 406,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-12T13:50:26+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "wishlisthero-assets.revampco.com",
