@@ -1,5 +1,50 @@
 [
  {
+  "domain": "tradeforsealed.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-12T02:05:41+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgrepublic.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-12T02:06:22+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcglore.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-12T02:05:52+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "steelcitycollectibles.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-12T02:06:24+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pandarator.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-12T02:05:48+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "wishlisthero-assets.revampco.com",
   "http_status": 403,
   "status": "blocked",
