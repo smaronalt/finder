@@ -9,6 +9,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tradeinn.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:43:17+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "thetokyochapter.com",
   "http_status": 404,
   "status": "rejected",
@@ -27,6 +36,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "thecardnest.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:43:06+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tcgcompare.com",
   "http_status": 404,
   "status": "rejected",
@@ -42,6 +60,24 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-13T13:53:27+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "store.storepass.co",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:43:34+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "shipleyspokemon.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:41:53+00:00",
   "discovery_source": "search"
  },
  {
@@ -108,6 +144,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokemonwizard.com",
+  "http_status": 429,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:42:32+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokemoncardprice.com",
   "http_status": 402,
   "status": "rejected",
@@ -153,6 +198,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "lordrushcollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:41:57+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "karwindscollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:42:10+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "k-tcg.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -189,6 +252,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "hillscards.co.uk",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:43:19+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "goat.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:42:18+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "g.co",
   "http_status": 400,
   "status": "rejected",
@@ -207,12 +288,30 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "doubleholo.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:42:14+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "discover-en.zenmarket.jp",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-13T13:52:18+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "dexcompare.io",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:41:36+00:00",
   "discovery_source": "search"
  },
  {
@@ -234,6 +333,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "cgccards.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:43:23+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "cdn.shopifycloud.com",
   "http_status": 403,
   "status": "blocked",
@@ -243,12 +351,30 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "cdn.binderpos.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:43:40+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "cardtrader.com",
   "http_status": 403,
   "status": "blocked",
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-13T08:28:19+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cardtracker.au",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:42:55+00:00",
   "discovery_source": "search"
  },
  {
@@ -276,6 +402,33 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-13T13:52:22+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "birchcollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:41:19+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "binderpos.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:43:38+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "bbtoystore.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T19:41:40+00:00",
   "discovery_source": "search"
  },
  {
