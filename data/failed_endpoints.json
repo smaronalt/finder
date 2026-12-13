@@ -9,6 +9,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "thetokyochapter.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:52:45+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "thesealedstandard.com",
   "http_status": 404,
   "status": "rejected",
@@ -27,12 +36,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tcgcarddealer.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:53:27+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "sealedstocks.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-13T02:11:02+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "ronsoscards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:54:34+00:00",
   "discovery_source": "search"
  },
  {
@@ -45,12 +72,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "ptcgostore.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:52:13+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokevault.com",
   "http_status": null,
   "status": "dead",
   "reason": "unreachable",
   "failures": 1,
   "last_checked": "2026-12-13T08:28:00+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokevalues.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:54:15+00:00",
   "discovery_source": "search"
  },
  {
@@ -72,6 +117,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "onepiece.gg",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:55:01+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "neokyo.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:52:41+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "midtowncomics.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -81,12 +144,48 @@
   "discovery_source": "search"
  },
  {
+  "domain": "metatcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:53:02+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "k-tcg.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-13T02:11:14+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "jasonislost-shop.fourthwall.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:54:30+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "japamart.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:52:26+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "ideal808.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:53:15+00:00",
   "discovery_source": "search"
  },
  {
@@ -108,12 +207,30 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "discover-en.zenmarket.jp",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:52:18+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "conf.config-security.com",
   "http_status": 200,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-13T08:28:23+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "code.jquery.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:54:57+00:00",
   "discovery_source": "link_crawl"
  },
  {
@@ -135,6 +252,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "cardrake.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:52:37+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "cardnallmiddletown.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
@@ -144,6 +270,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "btob.pokeninjapan.store",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:52:22+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "api.config-security.com",
   "http_status": 404,
   "status": "rejected",
@@ -151,6 +286,15 @@
   "failures": 0,
   "last_checked": "2026-12-13T08:28:27+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "amazingmtg.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T13:52:56+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "alchemistsrefuge.tcgplayerpro.com",
