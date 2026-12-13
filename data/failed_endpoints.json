@@ -1,5 +1,14 @@
 [
  {
+  "domain": "untappedgames.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T08:28:04+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "thesealedstandard.com",
   "http_status": 404,
   "status": "rejected",
@@ -33,6 +42,15 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-13T02:11:10+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokevault.com",
+  "http_status": null,
+  "status": "dead",
+  "reason": "unreachable",
+  "failures": 1,
+  "last_checked": "2026-12-13T08:28:00+00:00",
   "discovery_source": "search"
  },
  {
@@ -90,6 +108,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "conf.config-security.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T08:28:23+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "cdn.shopifycloud.com",
   "http_status": 403,
   "status": "blocked",
@@ -99,12 +126,30 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "cardtrader.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-13T08:28:19+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "cardnallmiddletown.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-13T02:11:58+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "api.config-security.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-13T08:28:27+00:00",
   "discovery_source": "link_crawl"
  },
  {
