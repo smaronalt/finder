@@ -1,11 +1,47 @@
 [
  {
+  "domain": "zenmarket.jp",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:09+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "trackalacker.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-14T02:14:18+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tokyocheapo.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:13+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgsync.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:22:46+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgcharts.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:24:07+00:00",
   "discovery_source": "search"
  },
  {
@@ -81,6 +117,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "packmagik.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:24:16+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "packhypecollective.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:24:46+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "owlcentralgames.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -99,12 +153,48 @@
   "discovery_source": "search"
  },
  {
+  "domain": "nobleknight.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:46+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "noblecards.crystalcommerce.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:22:50+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "newegg.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:24+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "myvegassingles.shop",
   "http_status": 403,
   "status": "blocked",
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-14T02:14:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "montasycomicsnyc.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:22:41+00:00",
   "discovery_source": "search"
  },
  {
@@ -153,6 +243,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "lucardiocollectibles.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:28+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "josephwriteranderson.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:56+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "hiddentreasuregaming.com",
   "http_status": 404,
   "status": "rejected",
@@ -162,6 +270,33 @@
   "discovery_source": "search"
  },
  {
+  "domain": "gamegoblins.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:00+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "forward2me.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:05+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "forms.gle",
+  "http_status": 400,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:24:56+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "flametailtrading.com",
   "http_status": 404,
   "status": "rejected",
@@ -169,6 +304,15 @@
   "failures": 0,
   "last_checked": "2026-12-14T08:58:45+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "events.meeplesandbeyond.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:24:52+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "en.japantravel.com",
@@ -186,6 +330,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-14T08:59:33+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "dollargeneral.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:22+00:00",
   "discovery_source": "search"
  },
  {
@@ -225,6 +378,24 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "bundles-admin.appstle.com",
+  "http_status": 401,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:24:58+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "boxlunch.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:24:11+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "bimtoy.us5.list-manage.com",
   "http_status": 404,
   "status": "rejected",
@@ -234,12 +405,30 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "americangeneraldistributors.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:28+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "agorahobby.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-14T02:15:10+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "adayofzen.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T14:23:18+00:00",
   "discovery_source": "search"
  },
  {
