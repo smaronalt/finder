@@ -61,9 +61,9 @@
    "last_run": "2026-12-14T08:57:43+00:00"
   },
   "Shiny Treasure ex japanese booster box": {
-   "runs": 2,
-   "new_domains": 12,
-   "last_run": "2026-12-13T19:40:43+00:00"
+   "runs": 3,
+   "new_domains": 14,
+   "last_run": "2026-12-14T19:48:43+00:00"
   },
   "Cyber Judge japanese booster box": {
    "runs": 3,
@@ -141,9 +141,9 @@
    "last_run": "2026-12-11T08:19:23+00:00"
   },
   "japanese pokemon cards sealed shop": {
-   "runs": 2,
-   "new_domains": 11,
-   "last_run": "2026-12-13T19:40:45+00:00"
+   "runs": 3,
+   "new_domains": 15,
+   "last_run": "2026-12-14T19:48:50+00:00"
   },
   "Crown Zenith pokemon sealed in stock": {
    "runs": 2,
@@ -166,9 +166,9 @@
    "last_run": "2026-12-11T14:05:28+00:00"
   },
   "Battle Partners japanese pokemon sealed shop": {
-   "runs": 1,
-   "new_domains": 3,
-   "last_run": "2026-12-11T14:05:30+00:00"
+   "runs": 2,
+   "new_domains": 7,
+   "last_run": "2026-12-14T19:48:48+00:00"
   },
   "Raging Surf japanese pokemon sealed shop": {
    "runs": 2,
@@ -181,9 +181,9 @@
    "last_run": "2026-12-11T14:05:33+00:00"
   },
   "independent trading card game store online pokemon": {
-   "runs": 2,
-   "new_domains": 12,
-   "last_run": "2026-12-13T19:40:53+00:00"
+   "runs": 3,
+   "new_domains": 19,
+   "last_run": "2026-12-14T19:48:47+00:00"
   },
   "Surging Sparks elite trainer box buy": {
    "runs": 1,
@@ -196,14 +196,14 @@
    "last_run": "2026-12-11T19:51:42+00:00"
   },
   "Future Flash japanese booster box": {
-   "runs": 1,
-   "new_domains": 3,
-   "last_run": "2026-12-11T19:51:44+00:00"
+   "runs": 2,
+   "new_domains": 7,
+   "last_run": "2026-12-14T19:48:52+00:00"
   },
   "pokemon card shop ships to usa": {
-   "runs": 2,
-   "new_domains": 12,
-   "last_run": "2026-12-13T19:40:47+00:00"
+   "runs": 3,
+   "new_domains": 16,
+   "last_run": "2026-12-14T19:48:45+00:00"
   },
   "Prismatic Evolutions booster box": {
    "runs": 1,
@@ -221,9 +221,9 @@
    "last_run": "2026-12-11T19:51:50+00:00"
   },
   "Temporal Forces pokemon sealed in stock": {
-   "runs": 2,
-   "new_domains": 13,
-   "last_run": "2026-12-13T19:40:52+00:00"
+   "runs": 3,
+   "new_domains": 16,
+   "last_run": "2026-12-14T19:48:42+00:00"
   },
   "Temporal Forces booster box": {
    "runs": 1,
@@ -511,11 +511,15 @@
   "collectorscafe.com": "2026-12-14T14:22:30+00:00",
   "icebergtcg.com": "2026-12-14T14:22:32+00:00",
   "meeplesandbeyond.com": "2026-12-14T14:22:35+00:00",
-  "oneupcards.com": "2026-12-14T14:22:37+00:00"
+  "oneupcards.com": "2026-12-14T14:22:37+00:00",
+  "bearsdencollectibles.com": "2026-12-14T19:48:54+00:00",
+  "boxedvinyl.com": "2026-12-14T19:48:56+00:00",
+  "joshscards.com": "2026-12-14T19:48:59+00:00",
+  "paladincards20.com": "2026-12-14T19:49:01+00:00"
  },
- "last_run": "2026-12-14T14:24:58+00:00",
+ "last_run": "2026-12-14T19:51:51+00:00",
  "search_usage": {
   "month": "2026-12",
-  "count": 112
+  "count": 119
  }
 }

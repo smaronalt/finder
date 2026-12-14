@@ -9,6 +9,51 @@
   "discovery_source": "search"
  },
  {
+  "domain": "walgreens.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:50:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "use.fontawesome.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:51:51+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "triptojapan.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:51:24+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tradingcardgarage.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:51:04+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tradingbloc.crystalcommerce.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:50:47+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "trackalacker.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -54,6 +99,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "store.pokemontcgpocket.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:49:53+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "snkrdunk.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -81,6 +135,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "psacard.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:51:47+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "pokipair.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -99,6 +162,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokemontcgsupplier.com",
+  "http_status": 202,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:51:14+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokedo.nl",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -114,6 +186,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-14T02:13:54+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pkmn.gg",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:49:13+00:00",
   "discovery_source": "search"
  },
  {
@@ -198,6 +279,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "midmichigansurplus.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:50:59+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "metropolisjapan.com",
   "http_status": 404,
   "status": "rejected",
@@ -213,6 +303,15 @@
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-14T02:15:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "mashable.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:49:38+00:00",
   "discovery_source": "search"
  },
  {
@@ -297,12 +396,30 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "floopscollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:51:45+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "flametailtrading.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-14T08:58:45+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "expsharegames.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:49:30+00:00",
   "discovery_source": "search"
  },
  {
@@ -369,6 +486,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "chaoscards.co.uk",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:51:18+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "cdn.xotiny.com",
   "http_status": 404,
   "status": "rejected",
@@ -376,6 +502,15 @@
   "failures": 0,
   "last_checked": "2026-12-14T08:59:55+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "ccgcastle.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:49:34+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "bundles-admin.appstle.com",
@@ -396,6 +531,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "blog.onemall.jp",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:49:43+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "bimtoy.us5.list-manage.com",
   "http_status": 404,
   "status": "rejected",
@@ -403,6 +547,15 @@
   "failures": 0,
   "last_checked": "2026-12-14T02:15:51+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "basedsetstcg.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T19:51:35+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "americangeneraldistributors.com",
