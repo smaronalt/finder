@@ -1,5 +1,158 @@
 [
  {
+  "domain": "trackalacker.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:14:18+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgcarddirect.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:01+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "sentryboxcards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:14:43+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokipair.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:13:37+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "poketop10.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:14:22+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokedata.io",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:13:54+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "owlcentralgames.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:14+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "myvegassingles.shop",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:14:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "metropolisjapan.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:33+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "media.buyee.jp",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "magicmadhouse.co.uk",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:06+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "hiddentreasuregaming.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:13:18+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "en.japantravel.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:40+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "collectorsrow.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:46+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "bimtoy.us5.list-manage.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:51+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "agorahobby.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:10+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "account.collectorsrow.cards",
+  "http_status": 406,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T02:15:44+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "untappedgames.com",
   "http_status": 410,
   "status": "rejected",
