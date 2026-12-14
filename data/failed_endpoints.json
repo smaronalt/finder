@@ -18,12 +18,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "snkrdunk.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:59:44+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "sentryboxcards.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-14T02:14:43+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pullsandpourslgs.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:59:44+00:00",
   "discovery_source": "search"
  },
  {
@@ -45,6 +63,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokedo.nl",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:59:29+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokedata.io",
   "http_status": 404,
   "status": "rejected",
@@ -60,6 +87,15 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-14T02:15:14+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "outof.games",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:58:06+00:00",
   "discovery_source": "search"
  },
  {
@@ -99,12 +135,39 @@
   "discovery_source": "search"
  },
  {
+  "domain": "lunahobbystore.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:59:25+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "luckybunnytcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:59:02+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "hiddentreasuregaming.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-14T02:13:18+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "flametailtrading.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:58:45+00:00",
   "discovery_source": "search"
  },
  {
@@ -117,12 +180,48 @@
   "discovery_source": "search"
  },
  {
+  "domain": "ebay.ca",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:59:33+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "discord.onestoptcg.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:59:59+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "dexhaul.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:58:27+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "collectorsrow.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-14T02:15:46+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "cdn.xotiny.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-14T08:59:55+00:00",
   "discovery_source": "link_crawl"
  },
  {
