@@ -1,5 +1,140 @@
 [
  {
+  "domain": "thetradingcardattic.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:07:32+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "thecriticalstrike.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:07:28+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "stores.comichub.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:07:13+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "starcitygames.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:06:12+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "remambo.jp",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:06:32+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokemastersvault.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:07:09+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "japanimportsinc.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:06:40+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "handsofahobbyist.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:07:24+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "gameshub.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:06:51+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "evcollectibles.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:07:19+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "dmcomics.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:06:08+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cdn-sf.vitals.app",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:07:55+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "cardova.co.jp",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:06:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cardkingdom.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:06:23+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "amazon.de",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T02:06:28+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "zenmarket.jp",
   "http_status": 404,
   "status": "non_shopify_candidate",
