@@ -1,5 +1,14 @@
 [
  {
+  "domain": "trapshopcollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:26:53+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "thetradingcardattic.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -15,6 +24,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-15T02:07:28+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgcompany.kr",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:27:04+00:00",
   "discovery_source": "search"
  },
  {
@@ -36,6 +54,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "setubridgeapps.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:28:33+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "setubridge.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:28:29+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "remambo.jp",
   "http_status": 200,
   "status": "rejected",
@@ -54,6 +90,33 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokecompare.com",
+  "http_status": 429,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:26:34+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pnwcardboard.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:28:08+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pkmn.world",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:27:27+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "japanimportsinc.com",
   "http_status": 404,
   "status": "rejected",
@@ -63,6 +126,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "hypertampa.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:28:35+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "hypercollectible.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:28:37+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "handsofahobbyist.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -70,6 +151,15 @@
   "failures": 0,
   "last_checked": "2026-12-15T02:07:24+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "geekerygames.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:28:25+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "gameshub.com",
@@ -90,6 +180,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "ebay.co.uk",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:26:49+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "dmcomics.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
@@ -97,6 +196,15 @@
   "failures": 0,
   "last_checked": "2026-12-15T02:06:08+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "collectbinghamton.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:28:23+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "cdn-sf.vitals.app",
@@ -123,6 +231,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-15T02:06:23+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "amazon.in",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-15T08:26:45+00:00",
   "discovery_source": "search"
  },
  {

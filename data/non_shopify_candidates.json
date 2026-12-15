@@ -1,5 +1,24 @@
 [
  {
+  "domain": "trapshopcollectibles.com",
+  "store_name": "Home",
+  "platform": "magento",
+  "products_endpoint": "https://trapshopcollectibles.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-15",
+  "last_checked": "2026-12-15T08:26:53+00:00",
+  "base_url": "https://trapshopcollectibles.com"
+ },
+ {
   "domain": "thetradingcardattic.com",
   "store_name": "Trading Card Attic",
   "platform": "magento",
@@ -55,6 +74,25 @@
   "date_discovered": "2026-12-15",
   "last_checked": "2026-12-15T02:07:09+00:00",
   "base_url": "https://pokemastersvault.com"
+ },
+ {
+  "domain": "pkmn.world",
+  "store_name": "PKMN World &#8211; Pokémon TCG Shop",
+  "platform": "woocommerce",
+  "products_endpoint": "https://pkmn.world/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-15",
+  "last_checked": "2026-12-15T08:27:27+00:00",
+  "base_url": "https://pkmn.world"
  },
  {
   "domain": "handsofahobbyist.com",

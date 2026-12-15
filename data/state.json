@@ -51,9 +51,9 @@
    "last_run": "2026-12-11T06:17:37+00:00"
   },
   "Raging Surf pokemon box buy": {
-   "runs": 2,
+   "runs": 3,
    "new_domains": 8,
-   "last_run": "2026-12-13T19:40:49+00:00"
+   "last_run": "2026-12-15T08:26:09+00:00"
   },
   "Paldean Fates pokemon sealed in stock": {
    "runs": 4,
@@ -86,9 +86,9 @@
    "last_run": "2026-12-14T08:57:48+00:00"
   },
   "Triplet Beat pokemon box buy": {
-   "runs": 1,
+   "runs": 2,
    "new_domains": 2,
-   "last_run": "2026-12-11T06:36:00+00:00"
+   "last_run": "2026-12-15T08:26:14+00:00"
   },
   "Ancient Roar japanese booster box": {
    "runs": 2,
@@ -96,9 +96,9 @@
    "last_run": "2026-12-14T02:12:56+00:00"
   },
   "Terastal Festival ex pokemon box buy": {
-   "runs": 1,
+   "runs": 2,
    "new_domains": 2,
-   "last_run": "2026-12-11T06:36:04+00:00"
+   "last_run": "2026-12-15T08:26:15+00:00"
   },
   "Battle Partners pokemon box buy": {
    "runs": 2,
@@ -111,9 +111,9 @@
    "last_run": "2026-12-15T02:05:47+00:00"
   },
   "Paradox Rift booster box": {
-   "runs": 3,
-   "new_domains": 22,
-   "last_run": "2026-12-14T14:22:24+00:00"
+   "runs": 4,
+   "new_domains": 27,
+   "last_run": "2026-12-15T08:26:07+00:00"
   },
   "Super Electric Breaker japanese pokemon sealed shop": {
    "runs": 2,
@@ -276,9 +276,9 @@
    "last_run": "2026-12-12T08:04:49+00:00"
   },
   "Crimson Haze japanese booster box": {
-   "runs": 1,
-   "new_domains": 3,
-   "last_run": "2026-12-12T08:04:51+00:00"
+   "runs": 2,
+   "new_domains": 8,
+   "last_run": "2026-12-15T08:26:17+00:00"
   },
   "Snow Hazard pokemon box buy": {
    "runs": 1,
@@ -351,9 +351,9 @@
    "last_run": "2026-12-12T19:41:00+00:00"
   },
   "Obsidian Flames booster box": {
-   "runs": 1,
-   "new_domains": 4,
-   "last_run": "2026-12-12T19:41:01+00:00"
+   "runs": 2,
+   "new_domains": 8,
+   "last_run": "2026-12-15T08:26:12+00:00"
   },
   "Cyber Judge pokemon box buy": {
    "runs": 1,
@@ -391,9 +391,9 @@
    "last_run": "2026-12-13T02:09:55+00:00"
   },
   "korean pokemon booster box buy": {
-   "runs": 1,
-   "new_domains": 5,
-   "last_run": "2026-12-13T02:09:56+00:00"
+   "runs": 2,
+   "new_domains": 10,
+   "last_run": "2026-12-15T08:26:10+00:00"
   },
   "Crown Zenith elite trainer box buy": {
    "runs": 1,
@@ -519,11 +519,15 @@
   "catchemallcentral.com": "2026-12-15T02:05:58+00:00",
   "pack-fresh.com": "2026-12-15T02:06:01+00:00",
   "phantomcardshop.com": "2026-12-15T02:06:04+00:00",
-  "phantomich.com": "2026-12-15T02:06:06+00:00"
+  "phantomich.com": "2026-12-15T02:06:06+00:00",
+  "7bucksapop.com": "2026-12-15T08:26:19+00:00",
+  "collectbinghamton.com": "2026-12-15T08:26:21+00:00",
+  "geekerygames.com": "2026-12-15T08:26:24+00:00",
+  "hypercollectiblestcg.com": "2026-12-15T08:26:26+00:00"
  },
- "last_run": "2026-12-15T02:08:01+00:00",
+ "last_run": "2026-12-15T08:28:37+00:00",
  "search_usage": {
   "month": "2026-12",
-  "count": 126
+  "count": 133
  }
 }
