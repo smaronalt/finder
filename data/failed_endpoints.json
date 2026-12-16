@@ -36,6 +36,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tcgcardinvestor.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T13:24:35+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tcagaming.com",
   "http_status": 404,
   "status": "rejected",
@@ -81,12 +90,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokehatch.fi",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-16T13:25:02+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokeab.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-16T07:29:26+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pocketpackstcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-16T13:24:57+00:00",
   "discovery_source": "search"
  },
  {
@@ -135,6 +162,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "king-punch.net",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T13:24:31+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "jkindex.io",
   "http_status": 404,
   "status": "rejected",
@@ -162,6 +198,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "goldstartcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-16T13:24:52+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "giantsportscards.com{{",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-16T13:25:06+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "fullgripgames.com",
   "http_status": 410,
   "status": "rejected",
@@ -169,6 +223,15 @@
   "failures": 0,
   "last_checked": "2026-12-16T07:29:53+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "filter-x4.globo.io",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T13:25:17+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "fanatics.live",
@@ -214,6 +277,15 @@
   "failures": 0,
   "last_checked": "2026-12-16T07:27:31+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "clickcease.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T13:25:06+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "cardprice.com",

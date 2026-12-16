@@ -76,6 +76,25 @@
   "base_url": "https://restockd.app"
  },
  {
+  "domain": "pokehatch.fi",
+  "store_name": "Pok&eacute; Hatch",
+  "platform": "woocommerce",
+  "products_endpoint": "https://pokehatch.fi/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-16",
+  "last_checked": "2026-12-16T13:25:02+00:00",
+  "base_url": "https://pokehatch.fi"
+ },
+ {
   "domain": "pokeab.com",
   "store_name": "pokeab.com",
   "platform": "magento",
@@ -95,6 +114,25 @@
   "base_url": "https://pokeab.com"
  },
  {
+  "domain": "pocketpackstcg.com",
+  "store_name": "PocketPacks TCG",
+  "platform": "woocommerce",
+  "products_endpoint": "https://pocketpackstcg.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-16",
+  "last_checked": "2026-12-16T13:24:57+00:00",
+  "base_url": "https://pocketpackstcg.com"
+ },
+ {
   "domain": "pixeltcg.net",
   "store_name": "Pixel TCG",
   "platform": "woocommerce",
@@ -112,6 +150,25 @@
   "date_discovered": "2026-12-16",
   "last_checked": "2026-12-16T07:28:33+00:00",
   "base_url": "https://pixeltcg.net"
+ },
+ {
+  "domain": "goldstartcg.com",
+  "store_name": "Goldstar Tcg",
+  "platform": "magento",
+  "products_endpoint": "https://goldstartcg.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-16",
+  "last_checked": "2026-12-16T13:24:52+00:00",
+  "base_url": "https://goldstartcg.com"
  },
  {
   "domain": "dicebreaker.com",
