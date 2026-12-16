@@ -1,5 +1,86 @@
 [
  {
+  "domain": "unpkg.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:35:11+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "tcagaming.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:34:29+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pikawiz.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:34:39+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "overhauledgames.com.au",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:34:37+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "japanpokemoncards.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:34:58+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "fanatics.live",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:35:07+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "ebay.us",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:35:03+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "cardprice.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:34:24+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "allstar.io",
+  "http_status": 429,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-16T01:34:14+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "workers.consentmo.com",
   "http_status": null,
   "status": "rejected",
