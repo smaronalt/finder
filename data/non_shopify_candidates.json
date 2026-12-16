@@ -95,6 +95,25 @@
   "base_url": "https://pokehatch.fi"
  },
  {
+  "domain": "pokeguardian.com",
+  "store_name": "PokeGuardian",
+  "platform": "unknown",
+  "products_endpoint": "https://pokeguardian.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-16",
+  "last_checked": "2026-12-16T19:07:24+00:00",
+  "base_url": "https://pokeguardian.com"
+ },
+ {
   "domain": "pokeab.com",
   "store_name": "pokeab.com",
   "platform": "magento",
@@ -190,6 +209,25 @@
   "base_url": "https://dicebreaker.com"
  },
  {
+  "domain": "culture-circle.com",
+  "store_name": "Culture Circle",
+  "platform": "shopify",
+  "products_endpoint": "https://culture-circle.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-16",
+  "last_checked": "2026-12-16T19:07:20+00:00",
+  "base_url": "https://culture-circle.com"
+ },
+ {
   "domain": "cardbit.com",
   "store_name": "cardbit",
   "platform": "magento",
@@ -207,6 +245,25 @@
   "date_discovered": "2026-12-16",
   "last_checked": "2026-12-16T07:30:03+00:00",
   "base_url": "https://cardbit.com"
+ },
+ {
+  "domain": "bulbacards.com",
+  "store_name": "bulbacards.com",
+  "platform": "magento",
+  "products_endpoint": "https://bulbacards.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-16",
+  "last_checked": "2026-12-16T19:08:28+00:00",
+  "base_url": "https://bulbacards.com"
  },
  {
   "domain": "trapshopcollectibles.com",

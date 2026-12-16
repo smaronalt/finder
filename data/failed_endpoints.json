@@ -1,5 +1,14 @@
 [
  {
+  "domain": "wargamer.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:08:32+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "unpkg.com",
   "http_status": 404,
   "status": "rejected",
@@ -36,12 +45,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tcghub.in",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:09:07+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tcgcardinvestor.com",
   "http_status": 200,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-16T13:24:35+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcg.one",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:07:14+00:00",
   "discovery_source": "search"
  },
  {
@@ -60,6 +87,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-16T07:27:48+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "starboardgames.com.au",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:08:12+00:00",
   "discovery_source": "search"
  },
  {
@@ -96,6 +132,15 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-16T13:25:02+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokeguardian.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:07:24+00:00",
   "discovery_source": "search"
  },
  {
@@ -160,6 +205,15 @@
   "failures": 0,
   "last_checked": "2026-12-16T07:29:22+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "loyalty-admin.appstle.com",
+  "http_status": 401,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:09:09+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "king-punch.net",
@@ -243,6 +297,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "eneba.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:08:37+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "ebay.us",
   "http_status": 404,
   "status": "rejected",
@@ -252,12 +315,57 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "ebay.com.au",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:07:41+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "dittobase.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:07:04+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "digitaltq.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:07:00+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "dicebreaker.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-16T07:28:29+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "da-planet.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:07:37+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "culture-circle.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:07:20+00:00",
   "discovery_source": "search"
  },
  {
@@ -288,6 +396,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "chance.live",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:09:13+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "cardprice.com",
   "http_status": 404,
   "status": "rejected",
@@ -313,6 +430,15 @@
   "failures": 0,
   "last_checked": "2026-12-16T07:30:03+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "bulbacards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-16T19:08:28+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "au.buynship.com",
