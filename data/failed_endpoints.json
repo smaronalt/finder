@@ -1,5 +1,14 @@
 [
  {
+  "domain": "victoryroadcardshop.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-17T07:28:20+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "uturitrading.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -27,12 +36,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "risingsuntcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-17T07:27:31+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "popstopandpokemonshop.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-17T01:26:43+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokemononepiecestore.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-17T07:28:05+00:00",
   "discovery_source": "search"
  },
  {
@@ -51,6 +78,24 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-17T01:26:47+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "bruteforcemtg.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-17T07:27:54+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "amazon.com.au",
+  "http_status": 503,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-17T07:27:27+00:00",
   "discovery_source": "search"
  },
  {

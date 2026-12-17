@@ -38,6 +38,25 @@
   "base_url": "https://unclestevescardshop.com"
  },
  {
+  "domain": "risingsuntcg.com",
+  "store_name": "Rising Sun TCG &#8211; India&#039;s Trusted TCG Vault",
+  "platform": "woocommerce",
+  "products_endpoint": "https://risingsuntcg.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-17",
+  "last_checked": "2026-12-17T07:27:31+00:00",
+  "base_url": "https://risingsuntcg.com"
+ },
+ {
   "domain": "popstopandpokemonshop.com",
   "store_name": "popstopandpokemonshop.com",
   "platform": "magento",
@@ -55,6 +74,25 @@
   "date_discovered": "2026-12-17",
   "last_checked": "2026-12-17T01:26:43+00:00",
   "base_url": "https://popstopandpokemonshop.com"
+ },
+ {
+  "domain": "pokemononepiecestore.com",
+  "store_name": "pokemon one piece store",
+  "platform": "woocommerce",
+  "products_endpoint": "https://pokemononepiecestore.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-17",
+  "last_checked": "2026-12-17T07:28:05+00:00",
+  "base_url": "https://pokemononepiecestore.com"
  },
  {
   "domain": "frankspokestore.com",
