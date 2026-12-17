@@ -54,6 +54,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tallytcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-17T19:10:09+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "swymstore-v3pro-01.swymrelay.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-17T19:10:24+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "shop.pokemon.co.jp",
   "http_status": 403,
   "status": "blocked",
@@ -87,6 +105,15 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-17T07:28:05+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokeboxusahq.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-17T19:09:54+00:00",
   "discovery_source": "search"
  },
  {
@@ -144,12 +171,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "assets.gemcommerce.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-17T19:10:26+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "amazon.com.au",
   "http_status": 503,
   "status": "blocked",
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-17T07:27:27+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "904pokejax.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-17T19:09:58+00:00",
   "discovery_source": "search"
  },
  {
