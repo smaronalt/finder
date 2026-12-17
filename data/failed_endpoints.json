@@ -9,6 +9,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "valorcollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-17T13:24:30+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "uturitrading.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -27,12 +36,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tradingcardempire.shop",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-17T13:24:19+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "thetrainercourtclub.shop",
   "http_status": null,
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
   "last_checked": "2026-12-17T01:27:14+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "shop.pokemon.co.jp",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-17T13:24:07+00:00",
   "discovery_source": "search"
  },
  {
@@ -61,6 +88,33 @@
   "failures": 0,
   "last_checked": "2026-12-17T07:28:05+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "morethanmeeples.com.au",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-17T13:24:50+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "membership-admin.appstle.com",
+  "http_status": 401,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-17T13:25:01+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "ggkc.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-17T13:24:52+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "frankspokestore.com",
