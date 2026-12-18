@@ -36,6 +36,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tcgtrue.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-18T19:14:42+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tcgsources.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -90,6 +99,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "potownstore.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-18T19:14:46+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokevault26.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-18T19:13:45+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "playriftbound.com",
   "http_status": 404,
   "status": "rejected",
@@ -97,6 +124,15 @@
   "failures": 0,
   "last_checked": "2026-12-18T07:31:51+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "phoenixfiregames.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-18T19:13:34+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "oripa.quicktcg.com",
@@ -124,6 +160,15 @@
   "failures": 0,
   "last_checked": "2026-12-18T01:27:06+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "fanaticscollect.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-18T19:14:48+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "dwarfdoom.com",
@@ -178,6 +223,15 @@
   "failures": 0,
   "last_checked": "2026-12-18T13:19:25+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "academy.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-18T19:14:06+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "victoryroadcardshop.com",
