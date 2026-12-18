@@ -36,6 +36,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "tcgsources.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-18T13:19:03+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgcollects.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-18T13:19:05+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "swivelscardshop.com",
   "http_status": 200,
   "status": "rejected",
@@ -135,6 +153,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "avospokestop.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-18T13:19:22+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "airfairgaming.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -142,6 +169,15 @@
   "failures": 0,
   "last_checked": "2026-12-18T01:26:48+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "account.ri-son.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-18T13:19:25+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "victoryroadcardshop.com",
