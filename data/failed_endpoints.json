@@ -18,12 +18,84 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "thepokepair.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:32+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "thehobbywarehouse.co.uk",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:28+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "swivelscardshop.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:05+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "shopify-extension.getredo.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-18T01:27:27+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "sell.quicktcg.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:59+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "resellcalendar.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "playriftbound.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:51+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "oripa.quicktcg.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:59+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "mystery.pullnbangrz.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:47+00:00",
   "discovery_source": "link_crawl"
  },
  {
@@ -43,6 +115,24 @@
   "failures": 0,
   "last_checked": "2026-12-18T01:27:23+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "chimeracollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:30:55+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cardwall.quicktcg.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-18T07:31:55+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "airfairgaming.com",
