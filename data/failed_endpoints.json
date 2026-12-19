@@ -1,5 +1,50 @@
 [
  {
+  "domain": "tcgdistributionwarehousejapan.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T01:26:08+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "superdragontoys.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T01:26:23+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "playersuniongames.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T01:26:19+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "japanecho.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T01:26:04+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "halloffametcg.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-19T01:26:00+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "wa.me",
   "http_status": 200,
   "status": "rejected",
