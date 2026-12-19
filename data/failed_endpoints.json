@@ -1,5 +1,14 @@
 [
  {
+  "domain": "thepokeshopbst.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:17:10+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tcgdistributionwarehousejapan.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -18,6 +27,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokemonstore.co",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:17:06+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "playersuniongames.com",
   "http_status": 404,
   "status": "rejected",
@@ -25,6 +43,24 @@
   "failures": 0,
   "last_checked": "2026-12-19T01:26:19+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "pigeontrail.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:17:15+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "mystictcg.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:18:02+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "japanecho.com",
@@ -43,6 +79,60 @@
   "failures": 0,
   "last_checked": "2026-12-19T01:26:00+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "esportsinsider.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:16:58+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "coolcard.se",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:17:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "collectomaniacs.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:17:19+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "artofpkm.com",
+  "http_status": 406,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:17:02+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "amazon.co.uk",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:17:53+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "accounts.sakurascardshop.com",
+  "http_status": 406,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T07:18:06+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "wa.me",
