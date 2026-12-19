@@ -1,5 +1,14 @@
 [
  {
+  "domain": "tradingcardbank.app",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T19:01:20+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "thepokeshopbst.com",
   "http_status": 404,
   "status": "rejected",
@@ -24,6 +33,24 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-19T13:12:20+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgtalk.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T19:01:05+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tcgrepublic.in",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-19T19:00:55+00:00",
   "discovery_source": "search"
  },
  {
@@ -54,6 +81,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokemoncardlist.net",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T19:00:47+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokecrimson.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -81,6 +117,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "omnificgames.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T19:00:43+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "mystictcg.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
@@ -96,6 +141,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-19T01:26:04+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "invictatcg.co.uk",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T19:00:52+00:00",
   "discovery_source": "search"
  },
  {
@@ -123,6 +177,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-19T07:16:58+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "elitefourum.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T19:00:38+00:00",
   "discovery_source": "search"
  },
  {
@@ -186,6 +249,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-19T07:18:06+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "account.pokemonwonder.com",
+  "http_status": 406,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T19:01:16+00:00",
   "discovery_source": "link_crawl"
  },
  {
