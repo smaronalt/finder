@@ -9,6 +9,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "themonstercardshop.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T13:11:38+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "teamripit.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T13:12:20+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tcgdistributionwarehousejapan.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -33,6 +51,15 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-19T07:17:06+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokecrimson.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T13:11:33+00:00",
   "discovery_source": "search"
  },
  {
@@ -81,6 +108,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "getgraded.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-19T13:11:29+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "esportsinsider.com",
   "http_status": 404,
   "status": "rejected",
@@ -106,6 +142,24 @@
   "failures": 0,
   "last_checked": "2026-12-19T07:17:19+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "cdn.opinew.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-19T13:12:27+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "catscrowngames.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-19T13:12:24+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "artofpkm.com",
