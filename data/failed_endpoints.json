@@ -1,5 +1,113 @@
 [
  {
+  "domain": "wholesalegaming.biz",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:50+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "shipbymail.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:41+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "ripnshiparena.live",
+  "http_status": 200,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:22:05+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "pkg.go.dev",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "news9.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:58+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "legendarycards.eu",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:54+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "japanesetcgwholesale.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:28+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "comgateway.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:49+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cartamagicaottawa.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:32+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cardchaos.app",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:22:09+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "bluemistcollectibles.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:22:00+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "151cardshops.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T01:21:45+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tradingcardbank.app",
   "http_status": 404,
   "status": "rejected",
@@ -2512,11 +2620,11 @@
  },
  {
   "domain": "pokevault.com",
-  "http_status": null,
-  "status": "dead",
-  "reason": "unreachable",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
   "failures": 1,
-  "last_checked": "2026-12-13T08:28:00+00:00",
+  "last_checked": "2026-12-20T01:22:13+00:00",
   "discovery_source": "search"
  },
  {
