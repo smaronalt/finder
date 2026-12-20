@@ -19,6 +19,25 @@
   "base_url": "https://ripnshiparena.live"
  },
  {
+  "domain": "pokecardfinder.com",
+  "store_name": "pokecardfinder",
+  "platform": "magento",
+  "products_endpoint": "https://pokecardfinder.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-20",
+  "last_checked": "2026-12-20T07:21:57+00:00",
+  "base_url": "https://pokecardfinder.com"
+ },
+ {
   "domain": "legendarycards.eu",
   "store_name": "LegendaryCards.eu",
   "platform": "magento",
@@ -55,6 +74,25 @@
   "date_discovered": "2026-12-20",
   "last_checked": "2026-12-20T01:21:28+00:00",
   "base_url": "https://japanesetcgwholesale.com"
+ },
+ {
+  "domain": "buylist.skiplupspokeshop.com",
+  "store_name": "Sell your Pokémon cards · Skiplup&#39;s Poke Shop",
+  "platform": "magento",
+  "products_endpoint": "https://buylist.skiplupspokeshop.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "link_crawl",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-20",
+  "last_checked": "2026-12-20T07:22:58+00:00",
+  "base_url": "https://buylist.skiplupspokeshop.com"
  },
  {
   "domain": "themonstercardshop.com",

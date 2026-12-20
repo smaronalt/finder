@@ -1,5 +1,14 @@
 [
  {
+  "domain": "youtu.be",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T07:22:54+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "wholesalegaming.biz",
   "http_status": null,
   "status": "rejected",
@@ -7,6 +16,24 @@
   "failures": 0,
   "last_checked": "2026-12-20T01:21:50+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "skiplupspokeshop.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-20T07:23:00+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "showcase.talentnest.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T07:22:40+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "shipbymail.com",
@@ -25,6 +52,15 @@
   "failures": 0,
   "last_checked": "2026-12-20T01:22:05+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "pokecardfinder.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-20T07:21:57+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "pkg.go.dev",
@@ -63,6 +99,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "dayonetcg.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T07:22:28+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "comgateway.com",
   "http_status": 200,
   "status": "rejected",
@@ -90,12 +135,30 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "buylist.skiplupspokeshop.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-20T07:22:58+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "bluemistcollectibles.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-20T01:22:00+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "account.shopatshowcaseusa.com",
+  "http_status": 406,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T07:22:44+00:00",
   "discovery_source": "link_crawl"
  },
  {
