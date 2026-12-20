@@ -18,6 +18,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "theblastvault.com",
+  "http_status": 401,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-20T13:15:15+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "skiplupspokeshop.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
@@ -54,6 +63,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "pokejorshtcg.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-20T13:15:38+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokecardfinder.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -72,12 +90,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pandashops.store",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-20T13:15:19+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "news9.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-20T01:21:58+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "mewtwo.eu",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-20T13:15:43+00:00",
   "discovery_source": "search"
  },
  {
@@ -96,6 +132,15 @@
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-20T01:21:28+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "faire.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-20T13:15:13+00:00",
   "discovery_source": "search"
  },
  {
@@ -135,12 +180,30 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "buylist.spankyscardshop.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T13:16:03+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "buylist.skiplupspokeshop.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-20T07:22:58+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "brucebuffer.com",
+  "http_status": 400,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T13:15:59+00:00",
   "discovery_source": "link_crawl"
  },
  {
