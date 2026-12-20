@@ -18,6 +18,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "thegamer.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:08:51+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "theblastvault.com",
   "http_status": 401,
   "status": "blocked",
@@ -25,6 +34,24 @@
   "failures": 0,
   "last_checked": "2026-12-20T13:15:15+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "tcgsealedalerts.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:08:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "spoilsandloot.bixgrow.com",
+  "http_status": 520,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:09:18+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "skiplupspokeshop.tcgplayerpro.com",
@@ -61,6 +88,33 @@
   "failures": 0,
   "last_checked": "2026-12-20T01:22:05+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "restock-master.hulkapps.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:09:18+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "quora.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:08:20+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokesaur.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:08:42+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "pokejorshtcg.com",
@@ -135,12 +189,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "highrackhoney.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:08:47+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "faire.com",
   "http_status": 403,
   "status": "blocked",
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2026-12-20T13:15:13+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "discovery-japan-partner.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:08:25+00:00",
   "discovery_source": "search"
  },
  {
@@ -214,6 +286,15 @@
   "failures": 0,
   "last_checked": "2026-12-20T01:22:00+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "bleedingcool.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-20T19:09:14+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "account.shopatshowcaseusa.com",
