@@ -27,6 +27,24 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "pfparticle.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-21T07:48:18+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "oakcoffeeandcollectables.com.au",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-21T07:48:22+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "d1639lhkj5l89m.cloudfront.net",
   "http_status": 410,
   "status": "rejected",

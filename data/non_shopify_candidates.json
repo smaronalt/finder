@@ -1,5 +1,24 @@
 [
  {
+  "domain": "oakcoffeeandcollectables.com.au",
+  "store_name": "Oak Coffee and Collectables",
+  "platform": "woocommerce",
+  "products_endpoint": "https://oakcoffeeandcollectables.com.au/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-21",
+  "last_checked": "2026-12-21T07:48:22+00:00",
+  "base_url": "https://oakcoffeeandcollectables.com.au"
+ },
+ {
   "domain": "ripnshiparena.live",
   "store_name": "Rip n Ship Arena",
   "platform": "shopify",
