@@ -1,5 +1,14 @@
 [
  {
+  "domain": "yestcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-21T13:29:48+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "swymstore-v3free-01.swymrelay.com",
   "http_status": 403,
   "status": "blocked",
@@ -27,6 +36,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "salamandertcg.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-21T13:29:43+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pfparticle.com",
   "http_status": 404,
   "status": "rejected",
@@ -45,6 +63,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "market.tcgguy.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-21T13:29:56+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "d1639lhkj5l89m.cloudfront.net",
   "http_status": 410,
   "status": "rejected",
@@ -61,6 +88,24 @@
   "failures": 0,
   "last_checked": "2026-12-21T01:51:55+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "cardboardaddictions.ca",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-21T13:29:33+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "b2b.tcghobby.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-21T13:30:01+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "adultanimefigures.com",
