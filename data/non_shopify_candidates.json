@@ -1,5 +1,24 @@
 [
  {
+  "domain": "mindensportscards.com",
+  "store_name": "Minden Sports Cards",
+  "platform": "magento",
+  "products_endpoint": "https://mindensportscards.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-22",
+  "last_checked": "2026-12-22T01:30:36+00:00",
+  "base_url": "https://mindensportscards.com"
+ },
+ {
   "domain": "yestcg.com",
   "store_name": "YesTCG",
   "platform": "magento",

@@ -1,5 +1,23 @@
 [
  {
+  "domain": "mindensportscards.com",
+  "http_status": 200,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-22T01:30:36+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "aesirgames.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-22T01:30:57+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "yestcg.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
