@@ -1,5 +1,32 @@
 [
  {
+  "domain": "tgscript.s3.amazonaws.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-22T07:35:59+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "shopperapproved.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-22T07:35:57+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "pokestore.co.za",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-22T07:35:48+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "mindensportscards.com",
   "http_status": 200,
   "status": "non_shopify_candidate",
@@ -7,6 +34,51 @@
   "failures": 0,
   "last_checked": "2026-12-22T01:30:36+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "filter-x2.globo.io",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-22T07:36:07+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "delihtz.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-22T07:35:27+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "continental-cards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-22T07:35:38+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "app.trustguard.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-22T07:36:03+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "apollosvault.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-22T07:35:50+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "aesirgames.tcgplayerpro.com",
