@@ -63,12 +63,39 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "share.google",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-23T19:18:13+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "locator.wizards.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-23T13:27:46+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "gem-mint-club.base44.app",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-23T19:18:17+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "cronkstudios.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-23T19:18:05+00:00",
   "discovery_source": "link_crawl"
  },
  {
@@ -105,6 +132,15 @@
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
   "last_checked": "2026-12-23T13:27:50+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "account.tradingcardworld.store",
+  "http_status": 406,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-23T19:18:09+00:00",
   "discovery_source": "link_crawl"
  },
  {
