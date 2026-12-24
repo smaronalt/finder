@@ -1,5 +1,14 @@
 [
  {
+  "domain": "vrarestore.goaffpro.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-24T13:27:53+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "victorypoint.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
@@ -24,6 +33,24 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-24T01:30:29+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "tc.cdnhub.co",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-24T13:27:38+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "pokett.app",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-24T13:27:27+00:00",
   "discovery_source": "search"
  },
  {
@@ -70,6 +97,24 @@
   "failures": 0,
   "last_checked": "2026-12-24T07:36:10+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "cdn.shopifycdn.net",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-24T13:27:57+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "cdn.savedby.io",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-24T13:27:59+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "cdn-gallery.xotiny.com",
