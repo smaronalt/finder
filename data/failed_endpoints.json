@@ -1,5 +1,14 @@
 [
  {
+  "domain": "victorypoint.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-24T07:36:23+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "unicorncards.co.uk",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -18,6 +27,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokemasterstcg.com",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-24T07:36:19+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pittpokeresearch.com",
   "http_status": 404,
   "status": "rejected",
@@ -25,6 +43,15 @@
   "failures": 0,
   "last_checked": "2026-12-24T01:30:51+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "kantocollective.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-24T07:35:58+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "hcaptcha.com",
@@ -36,12 +63,39 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "donbananza.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-24T07:36:10+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "cdn-gallery.xotiny.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-24T01:30:41+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "cardsnearby.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-24T07:35:42+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "buylist.vividimaginationcollectibles.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-24T07:36:28+00:00",
   "discovery_source": "link_crawl"
  },
  {
@@ -52,6 +106,15 @@
   "failures": 0,
   "last_checked": "2026-12-24T01:30:37+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "blueglovetcg.com",
+  "http_status": 401,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-24T07:36:21+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "bigorbitcards.co.uk",
