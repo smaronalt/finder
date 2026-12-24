@@ -19,6 +19,25 @@
   "base_url": "https://unicorncards.co.uk"
  },
  {
+  "domain": "pokemed.shop",
+  "store_name": "Pokemed",
+  "platform": "woocommerce",
+  "products_endpoint": "https://pokemed.shop/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-24",
+  "last_checked": "2026-12-24T19:12:40+00:00",
+  "base_url": "https://pokemed.shop"
+ },
+ {
   "domain": "kantocollective.com",
   "store_name": "Kanto Collective",
   "platform": "woocommerce",
@@ -55,6 +74,25 @@
   "date_discovered": "2026-12-24",
   "last_checked": "2026-12-24T07:36:10+00:00",
   "base_url": "https://donbananza.com"
+ },
+ {
+  "domain": "chaoticfactory.com.au",
+  "store_name": "Chaotic Factory",
+  "platform": "unknown",
+  "products_endpoint": "https://chaoticfactory.com.au/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-24",
+  "last_checked": "2026-12-24T19:12:33+00:00",
+  "base_url": "https://chaoticfactory.com.au"
  },
  {
   "domain": "buylist.elite4tcg.com",

@@ -54,12 +54,39 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokemonboosterboxes.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:47+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokemed.shop",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:40+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokemasterstcg.com",
   "http_status": 200,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-24T07:36:19+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokemastercenter.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:35+00:00",
   "discovery_source": "search"
  },
  {
@@ -90,12 +117,84 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "gamehavenstgeorge.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:55+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "gamehavensandy.myshopify.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:52+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "gamehavenonline.myshopify.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:59+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "gamehavenherriman.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:13:07+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "gamehavenbountiful.myshopify.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:53+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "events.yourgamehaven.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:52+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "enchantedeventscenter.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:59+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "donbananza.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
   "reason": "",
   "failures": 0,
   "last_checked": "2026-12-24T07:36:10+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "chaoticfactory.com.au",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-24T19:12:33+00:00",
   "discovery_source": "search"
  },
  {
