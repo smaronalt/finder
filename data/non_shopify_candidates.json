@@ -1,5 +1,24 @@
 [
  {
+  "domain": "quanickcards.com",
+  "store_name": "Quanick Cards",
+  "platform": "magento",
+  "products_endpoint": "https://quanickcards.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-25",
+  "last_checked": "2026-12-25T13:18:01+00:00",
+  "base_url": "https://quanickcards.com"
+ },
+ {
   "domain": "unicorncards.co.uk",
   "store_name": "Unicorn Cards",
   "platform": "magento",

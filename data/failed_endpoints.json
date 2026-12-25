@@ -18,6 +18,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "quanickcards.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-25T13:18:01+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "perfectrares.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-25T13:18:09+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "macys.com",
   "http_status": 403,
   "status": "blocked",
