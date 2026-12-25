@@ -1,11 +1,29 @@
 [
  {
+  "domain": "singles.collectorstore.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-25T07:36:11+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "searchundergroundtcg.com",
   "http_status": null,
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
   "last_checked": "2026-12-25T01:30:22+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "macys.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-25T07:35:47+00:00",
   "discovery_source": "search"
  },
  {
