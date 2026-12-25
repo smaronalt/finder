@@ -1,5 +1,81 @@
 [
  {
+  "domain": "searchundergroundtcg.com",
+  "store_name": "searchundergroundtcg.com",
+  "platform": "unknown",
+  "products_endpoint": "https://searchundergroundtcg.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": false,
+  "discovery_source": "search",
+  "http_status": null,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "date_discovered": "2026-12-25",
+  "last_checked": "2026-12-25T01:30:22+00:00",
+  "base_url": "https://searchundergroundtcg.com"
+ },
+ {
+  "domain": "gorgepokeshop.tcgplayerpro.com",
+  "store_name": "gorgepokeshop.tcgplayerpro.com",
+  "platform": "unknown",
+  "products_endpoint": "https://gorgepokeshop.tcgplayerpro.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": false,
+  "discovery_source": "link_crawl",
+  "http_status": 403,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "date_discovered": "2026-12-25",
+  "last_checked": "2026-12-25T01:30:28+00:00",
+  "base_url": "https://gorgepokeshop.tcgplayerpro.com"
+ },
+ {
+  "domain": "boosterpackcards.com",
+  "store_name": "Booster Pack Cards",
+  "platform": "shopify",
+  "products_endpoint": "https://boosterpackcards.com/products.json",
+  "endpoint_working": true,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 250,
+  "pokemon_product_count": 108,
+  "sealed_product_count": 82,
+  "currency": "USD",
+  "status": "approved",
+  "reason": "",
+  "date_discovered": "2026-12-25",
+  "last_checked": "2026-12-25T01:30:22+00:00",
+  "base_url": "https://boosterpackcards.com"
+ },
+ {
+  "domain": "binderpos-big-calendar-1490e.web.app",
+  "store_name": "React App",
+  "platform": "unknown",
+  "products_endpoint": "https://binderpos-big-calendar-1490e.web.app/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": false,
+  "discovery_source": "link_crawl",
+  "http_status": 200,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "date_discovered": "2026-12-25",
+  "last_checked": "2026-12-25T01:30:26+00:00",
+  "base_url": "https://binderpos-big-calendar-1490e.web.app"
+ },
+ {
   "domain": "yumecards.ca",
   "store_name": "Yume Cards Inc.",
   "platform": "shopify",
@@ -15538,7 +15614,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-11",
-  "last_checked": "2026-12-11T06:37:21+00:00",
+  "last_checked": "2026-12-25T01:30:28+00:00",
   "base_url": "https://tfecardandgames.com"
  },
  {
@@ -16469,7 +16545,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-11",
-  "last_checked": "2026-12-11T19:53:00+00:00",
+  "last_checked": "2026-12-25T01:30:29+00:00",
   "base_url": "https://pokemoncardsusa.shop"
  },
  {
@@ -16792,7 +16868,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-11",
-  "last_checked": "2026-12-11T06:39:05+00:00",
+  "last_checked": "2026-12-25T01:30:29+00:00",
   "base_url": "https://monorail-edge.shopifysvc.com"
  },
  {
@@ -16925,7 +17001,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-11",
-  "last_checked": "2026-12-11T08:21:49+00:00",
+  "last_checked": "2026-12-25T01:30:29+00:00",
   "base_url": "https://linktr.ee"
  },
  {
@@ -17096,7 +17172,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-11",
-  "last_checked": "2026-12-11T19:53:23+00:00",
+  "last_checked": "2026-12-25T01:30:29+00:00",
   "base_url": "https://jyw-pokeca.com"
  },
  {

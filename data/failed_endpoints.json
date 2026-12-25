@@ -1,5 +1,32 @@
 [
  {
+  "domain": "searchundergroundtcg.com",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-25T01:30:22+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "gorgepokeshop.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-25T01:30:28+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "binderpos-big-calendar-1490e.web.app",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-25T01:30:26+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "vrarestore.goaffpro.com",
   "http_status": null,
   "status": "rejected",
@@ -4271,7 +4298,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-11T06:37:21+00:00",
+  "last_checked": "2026-12-25T01:30:28+00:00",
   "discovery_source": "search"
  },
  {
@@ -4523,7 +4550,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-11T19:53:00+00:00",
+  "last_checked": "2026-12-25T01:30:29+00:00",
   "discovery_source": "search"
  },
  {
@@ -4568,7 +4595,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-11T06:39:05+00:00",
+  "last_checked": "2026-12-25T01:30:29+00:00",
   "discovery_source": "link_crawl"
  },
  {
@@ -4622,7 +4649,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-11T08:21:49+00:00",
+  "last_checked": "2026-12-25T01:30:29+00:00",
   "discovery_source": "link_crawl"
  },
  {
@@ -4658,7 +4685,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-11T19:53:23+00:00",
+  "last_checked": "2026-12-25T01:30:29+00:00",
   "discovery_source": "search"
  },
  {
