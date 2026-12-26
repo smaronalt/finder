@@ -3565,8 +3565,8 @@
   "reason": "robots_disallow_or_unreachable",
   "discovery_source": "search",
   "date_discovered": "2026-12-12",
-  "last_checked": "2026-12-12T02:05:48+00:00",
-  "next_check": "2026-12-26",
+  "last_checked": "2026-12-26T01:27:59+00:00",
+  "next_check": "2027-01-09",
   "failures": 0
  },
  "tcglore.com": {
@@ -3943,8 +3943,8 @@
   "reason": "robots_disallow_or_unreachable",
   "discovery_source": "search",
   "date_discovered": "2026-12-12",
-  "last_checked": "2026-12-12T08:05:39+00:00",
-  "next_check": "2026-12-26",
+  "last_checked": "2026-12-26T01:27:59+00:00",
+  "next_check": "2027-01-09",
   "failures": 0
  },
  "raekotcg.com": {
@@ -4237,8 +4237,8 @@
   "reason": "robots_disallow_or_unreachable",
   "discovery_source": "search",
   "date_discovered": "2026-12-12",
-  "last_checked": "2026-12-12T13:48:58+00:00",
-  "next_check": "2026-12-26",
+  "last_checked": "2026-12-26T01:28:00+00:00",
+  "next_check": "2027-01-09",
   "failures": 0
  },
  "cardtrack.com": {
@@ -4972,8 +4972,8 @@
   "reason": "robots_disallow_or_unreachable",
   "discovery_source": "link_crawl",
   "date_discovered": "2026-12-12",
-  "last_checked": "2026-12-12T19:43:09+00:00",
-  "next_check": "2026-12-26",
+  "last_checked": "2026-12-26T01:28:00+00:00",
+  "next_check": "2027-01-09",
   "failures": 0
  },
  "thesealedstandard.com": {
@@ -20577,6 +20577,48 @@
   "date_discovered": "2026-12-25",
   "last_checked": "2026-12-25T19:09:22+00:00",
   "next_check": "2027-02-23",
+  "failures": 0
+ },
+ "cook-groups.com": {
+  "domain": "cook-groups.com",
+  "store_name": "Cook Groups",
+  "platform": "magento",
+  "base_url": "https://cook-groups.com",
+  "products_endpoint": "https://cook-groups.com/products.json",
+  "endpoint_working": false,
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "pokemon_retailer": false,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "discovery_source": "search",
+  "date_discovered": "2026-12-26",
+  "last_checked": "2026-12-26T01:27:54+00:00",
+  "next_check": "2027-01-25",
+  "failures": 0
+ },
+ "cardculttcg.com": {
+  "domain": "cardculttcg.com",
+  "store_name": "CardCultTcg",
+  "platform": "shopify",
+  "base_url": "https://cardculttcg.com",
+  "products_endpoint": "https://cardculttcg.com/products.json",
+  "endpoint_working": false,
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "pokemon_retailer": true,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "discovery_source": "search",
+  "date_discovered": "2026-12-26",
+  "last_checked": "2026-12-26T01:27:59+00:00",
+  "next_check": "2027-01-25",
   "failures": 0
  }
 }

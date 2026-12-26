@@ -1,5 +1,43 @@
 [
  {
+  "domain": "cook-groups.com",
+  "store_name": "Cook Groups",
+  "platform": "magento",
+  "products_endpoint": "https://cook-groups.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": false,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "date_discovered": "2026-12-26",
+  "last_checked": "2026-12-26T01:27:54+00:00",
+  "base_url": "https://cook-groups.com"
+ },
+ {
+  "domain": "cardculttcg.com",
+  "store_name": "CardCultTcg",
+  "platform": "shopify",
+  "products_endpoint": "https://cardculttcg.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-26",
+  "last_checked": "2026-12-26T01:27:59+00:00",
+  "base_url": "https://cardculttcg.com"
+ },
+ {
   "domain": "sportsworldcardshop.com",
   "store_name": "Sports World Card Shop",
   "platform": "shopify",
@@ -14246,7 +14284,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-12",
-  "last_checked": "2026-12-12T08:05:39+00:00",
+  "last_checked": "2026-12-26T01:27:59+00:00",
   "base_url": "https://thegreatvault.com"
  },
  {
@@ -14588,7 +14626,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-12",
-  "last_checked": "2026-12-12T19:43:09+00:00",
+  "last_checked": "2026-12-26T01:28:00+00:00",
   "base_url": "https://play.cookieruntcg.com"
  },
  {
@@ -14645,7 +14683,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-12",
-  "last_checked": "2026-12-12T02:05:48+00:00",
+  "last_checked": "2026-12-26T01:27:59+00:00",
   "base_url": "https://pandarator.com"
  },
  {
@@ -14816,7 +14854,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-12",
-  "last_checked": "2026-12-12T13:48:58+00:00",
+  "last_checked": "2026-12-26T01:28:00+00:00",
   "base_url": "https://lagamingtcg.com"
  },
  {
