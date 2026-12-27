@@ -1,5 +1,59 @@
 [
  {
+  "domain": "tcgpro.co.jp",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-27T01:28:24+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "symphony-games.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-27T01:28:28+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "summitlabsla.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-27T01:28:37+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokeprofit.ca",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-27T01:28:33+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "legacycomics.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-27T01:28:41+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "essential-japan.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-27T01:28:20+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "vanric.games",
   "http_status": 429,
   "status": "blocked",
@@ -3767,7 +3821,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-13T19:41:53+00:00",
+  "last_checked": "2026-12-27T01:28:43+00:00",
   "discovery_source": "search"
  },
  {
