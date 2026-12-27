@@ -76,6 +76,25 @@
   "base_url": "https://pokeprofit.ca"
  },
  {
+  "domain": "pokemoncard.io",
+  "store_name": "PokemonCard",
+  "platform": "magento",
+  "products_endpoint": "https://pokemoncard.io/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": false,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "date_discovered": "2026-12-27",
+  "last_checked": "2026-12-27T07:26:13+00:00",
+  "base_url": "https://pokemoncard.io"
+ },
+ {
   "domain": "legacycomics.com",
   "store_name": "Legacy Comics and Cards",
   "platform": "woocommerce",
@@ -95,6 +114,25 @@
   "base_url": "https://legacycomics.com"
  },
  {
+  "domain": "jcccshop.com",
+  "store_name": "Joshua&#39;s Card &amp; Coin Shop",
+  "platform": "shopify",
+  "products_endpoint": "https://jcccshop.com/products.json",
+  "endpoint_working": true,
+  "pokemon_retailer": false,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 250,
+  "pokemon_product_count": 2,
+  "sealed_product_count": 0,
+  "currency": "USD",
+  "status": "rejected",
+  "reason": "not_enough_pokemon_sealed_products",
+  "date_discovered": "2026-12-27",
+  "last_checked": "2026-12-27T07:26:20+00:00",
+  "base_url": "https://jcccshop.com"
+ },
+ {
   "domain": "essential-japan.com",
   "store_name": "Essential Japan",
   "platform": "magento",
@@ -112,6 +150,25 @@
   "date_discovered": "2026-12-27",
   "last_checked": "2026-12-27T01:28:20+00:00",
   "base_url": "https://essential-japan.com"
+ },
+ {
+  "domain": "cosmicdestroyers.com",
+  "store_name": "Cosmic Destroyer’s Collectibles",
+  "platform": "shopify",
+  "products_endpoint": "https://cosmicdestroyers.com/products.json",
+  "endpoint_working": true,
+  "pokemon_retailer": false,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 250,
+  "pokemon_product_count": 7,
+  "sealed_product_count": 1,
+  "currency": "USD",
+  "status": "rejected",
+  "reason": "not_enough_pokemon_sealed_products",
+  "date_discovered": "2026-12-27",
+  "last_checked": "2026-12-27T07:26:09+00:00",
+  "base_url": "https://cosmicdestroyers.com"
  },
  {
   "domain": "vanric.games",
