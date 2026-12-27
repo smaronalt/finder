@@ -95,6 +95,25 @@
   "base_url": "https://pokemoncard.io"
  },
  {
+  "domain": "otakura.com",
+  "store_name": "Otakura",
+  "platform": "shopify",
+  "products_endpoint": "https://otakura.com/products.json",
+  "endpoint_working": true,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 250,
+  "pokemon_product_count": 93,
+  "sealed_product_count": 57,
+  "currency": "EUR",
+  "status": "pending",
+  "reason": "currency_EUR_needs_review",
+  "date_discovered": "2026-12-27",
+  "last_checked": "2026-12-27T13:15:36+00:00",
+  "base_url": "https://otakura.com"
+ },
+ {
   "domain": "legacycomics.com",
   "store_name": "Legacy Comics and Cards",
   "platform": "woocommerce",
