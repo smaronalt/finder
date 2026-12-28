@@ -19,6 +19,25 @@
   "base_url": "https://rebuyengine.com"
  },
  {
+  "domain": "pokekingshop.com",
+  "store_name": "PokeKingShop",
+  "platform": "shopify",
+  "products_endpoint": "https://pokekingshop.com/products.json",
+  "endpoint_working": true,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 187,
+  "pokemon_product_count": 73,
+  "sealed_product_count": 35,
+  "currency": "USD",
+  "status": "approved",
+  "reason": "",
+  "date_discovered": "2026-12-28",
+  "last_checked": "2026-12-28T07:52:49+00:00",
+  "base_url": "https://pokekingshop.com"
+ },
+ {
   "domain": "playpeak.eu",
   "store_name": "Playpeak",
   "platform": "shopify",
@@ -55,6 +74,25 @@
   "date_discovered": "2026-12-28",
   "last_checked": "2026-12-28T01:38:21+00:00",
   "base_url": "https://jayscollectibles.com"
+ },
+ {
+  "domain": "hoctcg.com",
+  "store_name": "HOC TCG",
+  "platform": "shopify",
+  "products_endpoint": "https://hoctcg.com/products.json",
+  "endpoint_working": true,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 250,
+  "pokemon_product_count": 167,
+  "sealed_product_count": 130,
+  "currency": "GBP",
+  "status": "pending",
+  "reason": "currency_GBP_needs_review",
+  "date_discovered": "2026-12-28",
+  "last_checked": "2026-12-28T07:52:55+00:00",
+  "base_url": "https://hoctcg.com"
  },
  {
   "domain": "cdn.rebuyengine.com",
