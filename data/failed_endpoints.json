@@ -1,5 +1,50 @@
 [
  {
+  "domain": "rebuyengine.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-28T01:38:25+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "playpeak.eu",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-28T01:38:16+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "jayscollectibles.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-28T01:38:21+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cdn.rebuyengine.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-28T01:38:29+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "cached.rebuyengine.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-28T01:38:33+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "trollandtoad.com",
   "http_status": 401,
   "status": "blocked",
@@ -3340,11 +3385,11 @@
  },
  {
   "domain": "pullsandpourslgs.com",
-  "http_status": null,
+  "http_status": 200,
   "status": "rejected",
-  "reason": "robots_disallow_or_unreachable",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
-  "last_checked": "2026-12-14T08:59:44+00:00",
+  "last_checked": "2026-12-28T01:38:41+00:00",
   "discovery_source": "search"
  },
  {
@@ -3497,7 +3542,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-14T19:50:59+00:00",
+  "last_checked": "2026-12-28T01:38:42+00:00",
   "discovery_source": "search"
  },
  {
@@ -3641,7 +3686,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-14T14:24:52+00:00",
+  "last_checked": "2026-12-28T01:38:42+00:00",
   "discovery_source": "link_crawl"
  },
  {
@@ -3682,11 +3727,11 @@
  },
  {
   "domain": "dexhaul.com",
-  "http_status": null,
-  "status": "rejected",
-  "reason": "robots_disallow_or_unreachable",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
   "failures": 0,
-  "last_checked": "2026-12-14T08:58:27+00:00",
+  "last_checked": "2026-12-28T01:38:37+00:00",
   "discovery_source": "search"
  },
  {
@@ -3776,7 +3821,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-14T14:23:28+00:00",
+  "last_checked": "2026-12-28T01:38:42+00:00",
   "discovery_source": "search"
  },
  {
