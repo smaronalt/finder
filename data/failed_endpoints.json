@@ -54,6 +54,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "gosupps.com",
+  "http_status": 429,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-28T19:16:59+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "cdn.rebuyengine.com",
   "http_status": 404,
   "status": "rejected",
@@ -70,6 +79,15 @@
   "failures": 0,
   "last_checked": "2026-12-28T01:38:33+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "banktcg.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-28T19:16:31+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "trollandtoad.com",
