@@ -1,5 +1,14 @@
 [
  {
+  "domain": "tcgprojp.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-29T07:43:19+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "rarerip.com",
   "http_status": 429,
   "status": "blocked",
@@ -7,6 +16,24 @@
   "failures": 0,
   "last_checked": "2026-12-29T02:10:34+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "luckytcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-29T07:43:23+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "designworks.app",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-29T07:43:28+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "cardpeer.com",
