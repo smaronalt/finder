@@ -45,6 +45,24 @@
   "discovery_source": "search"
  },
  {
+  "domain": "hlj.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-29T19:21:05+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "efantasy.gr",
+  "http_status": 200,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-29T19:20:58+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "designworks.app",
   "http_status": 404,
   "status": "rejected",
@@ -52,6 +70,15 @@
   "failures": 0,
   "last_checked": "2026-12-29T07:43:28+00:00",
   "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "carousell.sg",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-29T19:21:00+00:00",
+  "discovery_source": "search"
  },
  {
   "domain": "cardpeer.com",
