@@ -114,6 +114,25 @@
   "base_url": "https://breakpointchicago.com"
  },
  {
+  "domain": "billsarchive.com",
+  "store_name": "Bill's Archive",
+  "platform": "magento",
+  "products_endpoint": "https://billsarchive.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": false,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "date_discovered": "2026-12-30",
+  "last_checked": "2026-12-30T07:36:17+00:00",
+  "base_url": "https://billsarchive.com"
+ },
+ {
   "domain": "tcgprojp.com",
   "store_name": "TCG Pro",
   "platform": "magento",

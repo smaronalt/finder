@@ -45,6 +45,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "billsarchive.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-30T07:36:17+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tcgprojp.com",
   "http_status": 404,
   "status": "non_shopify_candidate",

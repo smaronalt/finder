@@ -22090,5 +22090,26 @@
   "last_checked": "2026-12-30T01:29:56+00:00",
   "next_check": "2027-01-29",
   "failures": 0
+ },
+ "billsarchive.com": {
+  "domain": "billsarchive.com",
+  "store_name": "Bill's Archive",
+  "platform": "magento",
+  "base_url": "https://billsarchive.com",
+  "products_endpoint": "https://billsarchive.com/products.json",
+  "endpoint_working": false,
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "pokemon_retailer": false,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "discovery_source": "search",
+  "date_discovered": "2026-12-30",
+  "last_checked": "2026-12-30T07:36:17+00:00",
+  "next_check": "2027-01-29",
+  "failures": 0
  }
 }
