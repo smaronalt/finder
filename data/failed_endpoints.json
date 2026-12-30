@@ -1,5 +1,50 @@
 [
  {
+  "domain": "projectccg.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-30T01:29:52+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "pokennoisseur.ca",
+  "http_status": 200,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-30T01:29:41+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "dragonairicabreaks.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-30T01:29:46+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "csmcollecting.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-30T01:29:50+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "cdn.nitroapps.co",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-30T01:29:56+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "tcgprojp.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -2332,11 +2377,11 @@
  },
  {
   "domain": "tcghub.in",
-  "http_status": null,
-  "status": "rejected",
-  "reason": "robots_disallow_or_unreachable",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
   "failures": 0,
-  "last_checked": "2026-12-16T19:09:07+00:00",
+  "last_checked": "2026-12-30T01:30:22+00:00",
   "discovery_source": "search"
  },
  {
@@ -2377,11 +2422,11 @@
  },
  {
   "domain": "starboardgames.com.au",
-  "http_status": null,
-  "status": "rejected",
-  "reason": "robots_disallow_or_unreachable",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
   "failures": 0,
-  "last_checked": "2026-12-16T19:08:12+00:00",
+  "last_checked": "2026-12-30T01:30:18+00:00",
   "discovery_source": "search"
  },
  {
@@ -2480,7 +2525,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-16T07:28:14+00:00",
+  "last_checked": "2026-12-30T01:30:12+00:00",
   "discovery_source": "search"
  },
  {
@@ -2525,7 +2570,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-16T01:34:58+00:00",
+  "last_checked": "2026-12-30T01:29:57+00:00",
   "discovery_source": "search"
  },
  {
@@ -2552,7 +2597,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-16T13:25:06+00:00",
+  "last_checked": "2026-12-30T01:30:12+00:00",
   "discovery_source": "link_crawl"
  },
  {

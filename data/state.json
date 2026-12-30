@@ -61,9 +61,9 @@
    "last_run": "2026-12-29T19:20:36+00:00"
   },
   "Shiny Treasure ex japanese booster box": {
-   "runs": 14,
+   "runs": 15,
    "new_domains": 21,
-   "last_run": "2026-12-28T07:52:29+00:00"
+   "last_run": "2026-12-30T01:29:15+00:00"
   },
   "Cyber Judge japanese booster box": {
    "runs": 19,
@@ -81,9 +81,9 @@
    "last_run": "2026-12-28T19:16:05+00:00"
   },
   "Wild Force japanese pokemon sealed shop": {
-   "runs": 10,
+   "runs": 11,
    "new_domains": 19,
-   "last_run": "2026-12-28T07:52:27+00:00"
+   "last_run": "2026-12-30T01:29:18+00:00"
   },
   "Triplet Beat pokemon box buy": {
    "runs": 4,
@@ -111,9 +111,9 @@
    "last_run": "2026-12-29T19:20:33+00:00"
   },
   "Paradox Rift booster box": {
-   "runs": 20,
-   "new_domains": 39,
-   "last_run": "2026-12-29T02:10:04+00:00"
+   "runs": 21,
+   "new_domains": 40,
+   "last_run": "2026-12-30T01:29:13+00:00"
   },
   "Super Electric Breaker japanese pokemon sealed shop": {
    "runs": 5,
@@ -201,9 +201,9 @@
    "last_run": "2026-12-27T19:06:46+00:00"
   },
   "pokemon card shop ships to usa": {
-   "runs": 21,
+   "runs": 22,
    "new_domains": 39,
-   "last_run": "2026-12-29T02:10:01+00:00"
+   "last_run": "2026-12-30T01:29:12+00:00"
   },
   "Prismatic Evolutions booster box": {
    "runs": 2,
@@ -276,9 +276,9 @@
    "last_run": "2026-12-26T07:25:46+00:00"
   },
   "Crimson Haze japanese booster box": {
-   "runs": 8,
-   "new_domains": 14,
-   "last_run": "2026-12-27T19:06:45+00:00"
+   "runs": 9,
+   "new_domains": 15,
+   "last_run": "2026-12-30T01:29:21+00:00"
   },
   "Snow Hazard pokemon box buy": {
    "runs": 2,
@@ -306,9 +306,9 @@
    "last_run": "2026-12-26T13:13:37+00:00"
   },
   "Paldean Fates booster box": {
-   "runs": 9,
-   "new_domains": 22,
-   "last_run": "2026-12-28T13:32:13+00:00"
+   "runs": 10,
+   "new_domains": 23,
+   "last_run": "2026-12-30T01:29:20+00:00"
   },
   "Scarlet & Violet 151 elite trainer box buy": {
    "runs": 1,
@@ -346,9 +346,9 @@
    "last_run": "2026-12-28T01:38:00+00:00"
   },
   "Twilight Masquerade booster box": {
-   "runs": 9,
-   "new_domains": 20,
-   "last_run": "2026-12-28T07:52:33+00:00"
+   "runs": 10,
+   "new_domains": 21,
+   "last_run": "2026-12-30T01:29:17+00:00"
   },
   "Obsidian Flames booster box": {
    "runs": 9,
@@ -519,8 +519,8 @@
   "catchemallcentral.com": "2026-12-29T19:20:47+00:00",
   "pack-fresh.com": "2026-12-29T19:20:50+00:00",
   "phantomcardshop.com": "2026-12-29T19:20:52+00:00",
-  "phantomich.com": "2026-12-15T02:06:06+00:00",
-  "7bucksapop.com": "2026-12-15T08:26:19+00:00",
+  "phantomich.com": "2026-12-30T01:29:28+00:00",
+  "7bucksapop.com": "2026-12-30T01:29:30+00:00",
   "collectbinghamton.com": "2026-12-15T08:26:21+00:00",
   "geekerygames.com": "2026-12-15T08:26:24+00:00",
   "hypercollectiblestcg.com": "2026-12-15T08:26:26+00:00",
@@ -688,11 +688,13 @@
   "pokekingshop.com": "2026-12-28T13:32:25+00:00",
   "tabletopvillage.com": "2026-12-29T02:10:13+00:00",
   "tcgreserve.com": "2026-12-29T02:10:15+00:00",
-  "pokeperkcards.com": "2026-12-29T07:43:08+00:00"
+  "pokeperkcards.com": "2026-12-29T07:43:08+00:00",
+  "cardboardkingdom.store": "2026-12-30T01:29:23+00:00",
+  "projectccg.com": "2026-12-30T01:29:26+00:00"
  },
- "last_run": "2026-12-29T19:21:17+00:00",
+ "last_run": "2026-12-30T01:30:22+00:00",
  "search_usage": {
   "month": "2026-12",
-  "count": 539
+  "count": 546
  }
 }
