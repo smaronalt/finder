@@ -1,5 +1,24 @@
 [
  {
+  "domain": "wholesale.kimstcgstore.com",
+  "store_name": "Wholesale Price List",
+  "platform": "magento",
+  "products_endpoint": "https://wholesale.kimstcgstore.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": false,
+  "discovery_source": "link_crawl",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "date_discovered": "2026-12-30",
+  "last_checked": "2026-12-30T13:24:21+00:00",
+  "base_url": "https://wholesale.kimstcgstore.com"
+ },
+ {
   "domain": "projectccg.tcgplayerpro.com",
   "store_name": "projectccg.tcgplayerpro.com",
   "platform": "unknown",

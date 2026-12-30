@@ -1,5 +1,14 @@
 [
  {
+  "domain": "wholesale.kimstcgstore.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-30T13:24:21+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "projectccg.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
