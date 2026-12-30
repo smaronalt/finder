@@ -9,6 +9,33 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "tcgwholesaleusa.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-30T19:17:42+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "spudstcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-30T19:17:59+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "sell2bbnovelties.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2026-12-30T19:17:38+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "projectccg.tcgplayerpro.com",
   "http_status": 403,
   "status": "blocked",
@@ -24,6 +51,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2026-12-30T01:29:41+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "feverproject.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2026-12-30T19:18:01+00:00",
   "discovery_source": "search"
  },
  {
