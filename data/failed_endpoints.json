@@ -1,5 +1,23 @@
 [
  {
+  "domain": "pinterest.jp",
+  "http_status": null,
+  "status": "rejected",
+  "reason": "robots_disallow_or_unreachable",
+  "failures": 0,
+  "last_checked": "2026-12-31T01:27:29+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "glit-h-f-w.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2026-12-31T01:27:33+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "wholesale.kimstcgstore.com",
   "http_status": 404,
   "status": "rejected",
@@ -2188,11 +2206,11 @@
  },
  {
   "domain": "victoryroadcardshop.com",
-  "http_status": null,
-  "status": "rejected",
-  "reason": "robots_disallow_or_unreachable",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
   "failures": 0,
-  "last_checked": "2026-12-17T07:28:20+00:00",
+  "last_checked": "2026-12-31T01:28:00+00:00",
   "discovery_source": "search"
  },
  {
@@ -2228,7 +2246,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-17T13:24:19+00:00",
+  "last_checked": "2026-12-31T01:28:00+00:00",
   "discovery_source": "search"
  },
  {
@@ -2237,7 +2255,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-17T01:27:14+00:00",
+  "last_checked": "2026-12-31T01:27:35+00:00",
   "discovery_source": "search"
  },
  {
@@ -2300,7 +2318,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-17T19:09:54+00:00",
+  "last_checked": "2026-12-31T01:28:00+00:00",
   "discovery_source": "search"
  },
  {
