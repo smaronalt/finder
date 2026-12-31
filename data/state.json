@@ -76,9 +76,9 @@
    "last_run": "2026-12-31T07:38:34+00:00"
   },
   "Ancient Roar japanese pokemon sealed shop": {
-   "runs": 8,
+   "runs": 9,
    "new_domains": 11,
-   "last_run": "2026-12-28T19:16:05+00:00"
+   "last_run": "2026-12-31T13:23:11+00:00"
   },
   "Wild Force japanese pokemon sealed shop": {
    "runs": 11,
@@ -126,9 +126,9 @@
    "last_run": "2026-12-24T07:35:27+00:00"
   },
   "Triplet Beat japanese pokemon sealed shop": {
-   "runs": 5,
+   "runs": 6,
    "new_domains": 11,
-   "last_run": "2026-12-28T19:16:04+00:00"
+   "last_run": "2026-12-31T13:23:09+00:00"
   },
   "Prismatic Evolutions pokemon sealed in stock": {
    "runs": 5,
@@ -151,9 +151,9 @@
    "last_run": "2026-12-31T07:38:38+00:00"
   },
   "Terastal Festival ex japanese pokemon sealed shop": {
-   "runs": 10,
-   "new_domains": 14,
-   "last_run": "2026-12-29T07:42:59+00:00"
+   "runs": 11,
+   "new_domains": 15,
+   "last_run": "2026-12-31T13:23:08+00:00"
   },
   "Obsidian Flames pokemon sealed in stock": {
    "runs": 6,
@@ -226,9 +226,9 @@
    "last_run": "2026-12-31T07:38:42+00:00"
   },
   "Temporal Forces booster box": {
-   "runs": 10,
+   "runs": 11,
    "new_domains": 15,
-   "last_run": "2026-12-29T07:43:00+00:00"
+   "last_run": "2026-12-31T13:23:04+00:00"
   },
   "Paldean Fates elite trainer box buy": {
    "runs": 2,
@@ -306,9 +306,9 @@
    "last_run": "2026-12-26T13:13:37+00:00"
   },
   "Paldean Fates booster box": {
-   "runs": 10,
+   "runs": 11,
    "new_domains": 23,
-   "last_run": "2026-12-30T01:29:20+00:00"
+   "last_run": "2026-12-31T13:23:03+00:00"
   },
   "Scarlet & Violet 151 elite trainer box buy": {
    "runs": 1,
@@ -326,9 +326,9 @@
    "last_run": "2026-12-30T07:36:00+00:00"
   },
   "Terastal Festival ex japanese booster box": {
-   "runs": 15,
+   "runs": 16,
    "new_domains": 27,
-   "last_run": "2026-12-30T07:35:52+00:00"
+   "last_run": "2026-12-31T13:23:06+00:00"
   },
   "Surging Sparks pokemon sealed in stock": {
    "runs": 4,
@@ -346,9 +346,9 @@
    "last_run": "2026-12-28T01:38:00+00:00"
   },
   "Twilight Masquerade booster box": {
-   "runs": 10,
+   "runs": 11,
    "new_domains": 21,
-   "last_run": "2026-12-30T01:29:17+00:00"
+   "last_run": "2026-12-31T13:23:13+00:00"
   },
   "Obsidian Flames booster box": {
    "runs": 10,
@@ -537,9 +537,9 @@
   "cardshoplive.com": "2026-12-31T07:38:47+00:00",
   "gemmintbreaks.com": "2026-12-31T07:38:49+00:00",
   "pkmn.store": "2026-12-31T07:38:51+00:00",
-  "pkmncolosseum.com": "2026-12-16T07:27:16+00:00",
-  "poke-collect.com": "2026-12-16T07:27:18+00:00",
-  "pokebucks.com": "2026-12-16T07:27:20+00:00",
+  "pkmncolosseum.com": "2026-12-31T13:23:17+00:00",
+  "poke-collect.com": "2026-12-31T13:23:19+00:00",
+  "pokebucks.com": "2026-12-31T13:23:22+00:00",
   "blazingcards.com": "2026-12-16T13:24:20+00:00",
   "giantsportscards.com": "2026-12-16T13:24:22+00:00",
   "korosseoshop.com": "2026-12-16T13:24:24+00:00",
@@ -694,11 +694,12 @@
   "breakpointchicago.com": "2026-12-30T07:36:06+00:00",
   "fungscollections.com": "2026-12-31T01:27:15+00:00",
   "glit-hobby.com": "2026-12-31T01:27:17+00:00",
-  "shopcollectorsclub.com": "2026-12-31T01:27:19+00:00"
+  "shopcollectorsclub.com": "2026-12-31T01:27:19+00:00",
+  "tcgfirebrand.com": "2026-12-31T13:23:15+00:00"
  },
- "last_run": "2026-12-31T07:39:40+00:00",
+ "last_run": "2026-12-31T13:23:28+00:00",
  "search_usage": {
   "month": "2026-12",
-  "count": 581
+  "count": 588
  }
 }

@@ -22531,5 +22531,26 @@
   "last_checked": "2026-12-31T07:39:40+00:00",
   "next_check": "2027-01-30",
   "failures": 0
+ },
+ "bravestore-tokyo.com": {
+  "domain": "bravestore-tokyo.com",
+  "store_name": "BRAVE STORE",
+  "platform": "shopify",
+  "base_url": "https://bravestore-tokyo.com",
+  "products_endpoint": "https://bravestore-tokyo.com/products.json",
+  "endpoint_working": true,
+  "http_status": 200,
+  "product_count": 32,
+  "pokemon_product_count": 32,
+  "sealed_product_count": 31,
+  "currency": "USD",
+  "pokemon_retailer": true,
+  "status": "approved",
+  "reason": "",
+  "discovery_source": "search",
+  "date_discovered": "2026-12-31",
+  "last_checked": "2026-12-31T13:23:28+00:00",
+  "next_check": "2027-01-30",
+  "failures": 0
  }
 }

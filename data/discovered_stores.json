@@ -209,6 +209,25 @@
   "base_url": "https://cardimports.com"
  },
  {
+  "domain": "bravestore-tokyo.com",
+  "store_name": "BRAVE STORE",
+  "platform": "shopify",
+  "products_endpoint": "https://bravestore-tokyo.com/products.json",
+  "endpoint_working": true,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 32,
+  "pokemon_product_count": 32,
+  "sealed_product_count": 31,
+  "currency": "USD",
+  "status": "approved",
+  "reason": "",
+  "date_discovered": "2026-12-31",
+  "last_checked": "2026-12-31T13:23:28+00:00",
+  "base_url": "https://bravestore-tokyo.com"
+ },
+ {
   "domain": "blade-gaming.square.site",
   "store_name": "blade-gaming.square.site",
   "platform": "unknown",
