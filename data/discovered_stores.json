@@ -38,6 +38,25 @@
   "base_url": "https://tcgsinglecards.com"
  },
  {
+  "domain": "tcgfront.com",
+  "store_name": "tcgfront.com",
+  "platform": "woocommerce",
+  "products_endpoint": "https://tcgfront.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2026-12-31",
+  "last_checked": "2026-12-31T19:10:23+00:00",
+  "base_url": "https://tcgfront.com"
+ },
+ {
   "domain": "tcgfirebrand.com",
   "store_name": "TCGFireBrand",
   "platform": "shopify",
@@ -207,6 +226,25 @@
   "date_discovered": "2026-12-31",
   "last_checked": "2026-12-31T01:27:28+00:00",
   "base_url": "https://cardimports.com"
+ },
+ {
+  "domain": "capyquesttcg.com",
+  "store_name": "CapyQuest TCG",
+  "platform": "shopify",
+  "products_endpoint": "https://capyquesttcg.com/products.json",
+  "endpoint_working": true,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 200,
+  "product_count": 108,
+  "pokemon_product_count": 19,
+  "sealed_product_count": 17,
+  "currency": "USD",
+  "status": "approved",
+  "reason": "",
+  "date_discovered": "2026-12-31",
+  "last_checked": "2026-12-31T19:10:29+00:00",
+  "base_url": "https://capyquesttcg.com"
  },
  {
   "domain": "bravestore-tokyo.com",
