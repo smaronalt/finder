@@ -1,5 +1,59 @@
 [
  {
+  "domain": "thepokebaron.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2027-01-01T01:36:08+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "prismatcg.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2027-01-01T01:35:39+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokeinsight.com",
+  "http_status": 410,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2027-01-01T01:36:16+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "manitobatcg.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2027-01-01T01:35:49+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "kroger.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2027-01-01T01:35:58+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "elitetrainershop.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2027-01-01T01:36:12+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "tcgsinglecards.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -2075,7 +2129,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-18T13:19:05+00:00",
+  "last_checked": "2027-01-01T01:36:25+00:00",
   "discovery_source": "search"
  },
  {
@@ -2156,7 +2210,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "failures": 0,
-  "last_checked": "2026-12-18T07:31:59+00:00",
+  "last_checked": "2027-01-01T01:36:16+00:00",
   "discovery_source": "link_crawl"
  },
  {
@@ -2242,11 +2296,11 @@
  },
  {
   "domain": "academy.com",
-  "http_status": null,
+  "http_status": 404,
   "status": "rejected",
-  "reason": "robots_disallow_or_unreachable",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
-  "last_checked": "2026-12-18T19:14:06+00:00",
+  "last_checked": "2027-01-01T01:36:29+00:00",
   "discovery_source": "search"
  },
  {

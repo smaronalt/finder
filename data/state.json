@@ -71,9 +71,9 @@
    "last_run": "2026-12-31T01:27:06+00:00"
   },
   "japanese pokemon card imports store": {
-   "runs": 29,
+   "runs": 30,
    "new_domains": 48,
-   "last_run": "2026-12-31T07:38:34+00:00"
+   "last_run": "2027-01-01T01:35:19+00:00"
   },
   "Ancient Roar japanese pokemon sealed shop": {
    "runs": 9,
@@ -111,9 +111,9 @@
    "last_run": "2026-12-31T19:10:08+00:00"
   },
   "Paradox Rift booster box": {
-   "runs": 22,
-   "new_domains": 40,
-   "last_run": "2026-12-31T01:27:02+00:00"
+   "runs": 23,
+   "new_domains": 41,
+   "last_run": "2027-01-01T01:35:17+00:00"
   },
   "Super Electric Breaker japanese pokemon sealed shop": {
    "runs": 6,
@@ -141,9 +141,9 @@
    "last_run": "2026-12-27T07:25:53+00:00"
   },
   "japanese pokemon cards sealed shop": {
-   "runs": 16,
+   "runs": 17,
    "new_domains": 25,
-   "last_run": "2026-12-30T19:17:21+00:00"
+   "last_run": "2027-01-01T01:35:22+00:00"
   },
   "Crown Zenith pokemon sealed in stock": {
    "runs": 9,
@@ -186,9 +186,9 @@
    "last_run": "2026-12-31T19:10:03+00:00"
   },
   "Surging Sparks elite trainer box buy": {
-   "runs": 2,
-   "new_domains": 3,
-   "last_run": "2026-12-24T07:35:29+00:00"
+   "runs": 3,
+   "new_domains": 8,
+   "last_run": "2027-01-01T01:35:25+00:00"
   },
   "Snow Hazard japanese booster box": {
    "runs": 5,
@@ -201,9 +201,9 @@
    "last_run": "2026-12-30T07:35:55+00:00"
   },
   "pokemon card shop ships to usa": {
-   "runs": 23,
+   "runs": 24,
    "new_domains": 40,
-   "last_run": "2026-12-31T01:27:04+00:00"
+   "last_run": "2027-01-01T01:35:16+00:00"
   },
   "Prismatic Evolutions booster box": {
    "runs": 2,
@@ -261,9 +261,9 @@
    "last_run": "2026-12-30T13:24:07+00:00"
   },
   "Paradox Rift elite trainer box buy": {
-   "runs": 2,
-   "new_domains": 5,
-   "last_run": "2026-12-26T13:13:34+00:00"
+   "runs": 3,
+   "new_domains": 8,
+   "last_run": "2027-01-01T01:35:21+00:00"
   },
   "Mask of Change japanese pokemon sealed shop": {
    "runs": 3,
@@ -276,9 +276,9 @@
    "last_run": "2026-12-26T07:25:46+00:00"
   },
   "Crimson Haze japanese booster box": {
-   "runs": 9,
+   "runs": 10,
    "new_domains": 15,
-   "last_run": "2026-12-30T01:29:21+00:00"
+   "last_run": "2027-01-01T01:35:24+00:00"
   },
   "Snow Hazard pokemon box buy": {
    "runs": 3,
@@ -543,9 +543,9 @@
   "blazingcards.com": "2026-12-31T19:10:14+00:00",
   "giantsportscards.com": "2026-12-31T19:10:16+00:00",
   "korosseoshop.com": "2026-12-31T19:10:18+00:00",
-  "leebrostcg.com": "2026-12-16T13:24:26+00:00",
-  "giant-breaks.myshopify.com": "2026-12-16T19:06:43+00:00",
-  "oneycollectibles.com": "2026-12-16T19:06:45+00:00",
+  "leebrostcg.com": "2027-01-01T01:35:30+00:00",
+  "giant-breaks.myshopify.com": "2027-01-01T01:35:32+00:00",
+  "oneycollectibles.com": "2027-01-01T01:35:35+00:00",
   "piccolainc.com": "2026-12-16T19:06:47+00:00",
   "pokecardhouse.com": "2026-12-16T19:06:49+00:00",
   "3gcards.com": "2026-12-17T01:26:25+00:00",
@@ -696,11 +696,12 @@
   "glit-hobby.com": "2026-12-31T01:27:17+00:00",
   "shopcollectorsclub.com": "2026-12-31T01:27:19+00:00",
   "tcgfirebrand.com": "2026-12-31T13:23:15+00:00",
-  "bravestore-tokyo.com": "2026-12-31T19:10:12+00:00"
+  "bravestore-tokyo.com": "2026-12-31T19:10:12+00:00",
+  "capyquesttcg.com": "2027-01-01T01:35:28+00:00"
  },
- "last_run": "2026-12-31T19:10:29+00:00",
+ "last_run": "2027-01-01T01:36:29+00:00",
  "search_usage": {
-  "month": "2026-12",
-  "count": 595
+  "month": "2027-01",
+  "count": 7
  }
 }
