@@ -1,5 +1,14 @@
 [
  {
+  "domain": "yellowroseretro.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2027-01-01T13:22:19+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "thepokebaron.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -27,6 +36,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokecardex.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2027-01-01T13:22:21+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "manitobatcg.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -42,6 +60,15 @@
   "reason": "access_restricted (not bypassed)",
   "failures": 0,
   "last_checked": "2027-01-01T01:35:58+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "extrabux.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2027-01-01T13:22:24+00:00",
   "discovery_source": "search"
  },
  {
