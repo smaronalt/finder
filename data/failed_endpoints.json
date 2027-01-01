@@ -9,6 +9,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "vermontgamingacademy.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2027-01-01T19:14:25+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "thepokebaron.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -45,6 +54,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "mobambacollects.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2027-01-01T19:14:20+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "manitobatcg.com",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -61,6 +79,15 @@
   "failures": 0,
   "last_checked": "2027-01-01T01:35:58+00:00",
   "discovery_source": "search"
+ },
+ {
+  "domain": "galactickentwood.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2027-01-01T19:14:37+00:00",
+  "discovery_source": "link_crawl"
  },
  {
   "domain": "extrabux.com",
@@ -96,6 +123,15 @@
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2027-01-01T07:39:48+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
+  "domain": "account.adtcg.com",
+  "http_status": 406,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2027-01-01T19:14:29+00:00",
   "discovery_source": "link_crawl"
  },
  {
