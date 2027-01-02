@@ -1,5 +1,24 @@
 [
  {
+  "domain": "cardvaluepro.com",
+  "store_name": "Card Value Pro",
+  "platform": "magento",
+  "products_endpoint": "https://cardvaluepro.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": false,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "date_discovered": "2027-01-02",
+  "last_checked": "2027-01-02T01:27:34+00:00",
+  "base_url": "https://cardvaluepro.com"
+ },
+ {
   "domain": "yellowroseretro.com",
   "store_name": "Yellow Rose Retro &#8211; Yellow Rose Retro Online Store",
   "platform": "woocommerce",
@@ -6608,7 +6627,7 @@
   "status": "rejected",
   "reason": "robots_disallow_or_unreachable",
   "date_discovered": "2026-12-19",
-  "last_checked": "2026-12-19T01:26:00+00:00",
+  "last_checked": "2027-01-02T01:27:34+00:00",
   "base_url": "https://halloffametcg.com"
  },
  {

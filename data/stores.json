@@ -15409,8 +15409,8 @@
   "reason": "robots_disallow_or_unreachable",
   "discovery_source": "search",
   "date_discovered": "2026-12-19",
-  "last_checked": "2026-12-19T01:26:00+00:00",
-  "next_check": "2027-01-02",
+  "last_checked": "2027-01-02T01:27:34+00:00",
+  "next_check": "2027-01-16",
   "failures": 0
  },
  "japanecho.com": {
@@ -23055,6 +23055,27 @@
   "date_discovered": "2027-01-01",
   "last_checked": "2027-01-01T19:14:37+00:00",
   "next_check": "2027-01-31",
+  "failures": 0
+ },
+ "cardvaluepro.com": {
+  "domain": "cardvaluepro.com",
+  "store_name": "Card Value Pro",
+  "platform": "magento",
+  "base_url": "https://cardvaluepro.com",
+  "products_endpoint": "https://cardvaluepro.com/products.json",
+  "endpoint_working": false,
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "pokemon_retailer": false,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "discovery_source": "search",
+  "date_discovered": "2027-01-02",
+  "last_checked": "2027-01-02T01:27:34+00:00",
+  "next_check": "2027-02-01",
   "failures": 0
  }
 }
