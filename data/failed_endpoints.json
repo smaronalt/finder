@@ -45,6 +45,15 @@
   "discovery_source": "link_crawl"
  },
  {
+  "domain": "cognitoforms.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2027-01-02T19:08:23+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "cardvaluepro.com",
   "http_status": 404,
   "status": "rejected",
