@@ -1,5 +1,24 @@
 [
  {
+  "domain": "pokemarketcap.com",
+  "store_name": "Shadowless",
+  "platform": "magento",
+  "products_endpoint": "https://pokemarketcap.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2027-01-02",
+  "last_checked": "2027-01-02T13:14:07+00:00",
+  "base_url": "https://pokemarketcap.com"
+ },
+ {
   "domain": "pokeitem.fr",
   "store_name": "PokéItem",
   "platform": "magento",
@@ -17,6 +36,25 @@
   "date_discovered": "2027-01-02",
   "last_checked": "2027-01-02T07:25:07+00:00",
   "base_url": "https://pokeitem.fr"
+ },
+ {
+  "domain": "bangerpack.com",
+  "store_name": "Bangerpack.com",
+  "platform": "magento",
+  "products_endpoint": "https://bangerpack.com/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2027-01-02",
+  "last_checked": "2027-01-02T13:14:03+00:00",
+  "base_url": "https://bangerpack.com"
  },
  {
   "domain": "yellowroseretro.com",

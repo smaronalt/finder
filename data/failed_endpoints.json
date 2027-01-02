@@ -9,6 +9,15 @@
   "discovery_source": "search"
  },
  {
+  "domain": "pokemarketcap.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2027-01-02T13:14:07+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "pokeitem.fr",
   "http_status": 404,
   "status": "non_shopify_candidate",
@@ -27,12 +36,30 @@
   "discovery_source": "search"
  },
  {
+  "domain": "envycardstore.tcgplayerpro.com",
+  "http_status": 403,
+  "status": "blocked",
+  "reason": "access_restricted (not bypassed)",
+  "failures": 0,
+  "last_checked": "2027-01-02T13:14:15+00:00",
+  "discovery_source": "link_crawl"
+ },
+ {
   "domain": "cardvaluepro.com",
   "http_status": 404,
   "status": "rejected",
   "reason": "products_json_unavailable_and_no_pokemon_store_signals",
   "failures": 0,
   "last_checked": "2027-01-02T01:27:34+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "bangerpack.com",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2027-01-02T13:14:03+00:00",
   "discovery_source": "search"
  },
  {
