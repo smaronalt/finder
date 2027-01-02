@@ -1,5 +1,32 @@
 [
  {
+  "domain": "thecollectibles.io",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2027-01-02T07:25:22+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "pokeitem.fr",
+  "http_status": 404,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "failures": 0,
+  "last_checked": "2027-01-02T07:25:07+00:00",
+  "discovery_source": "search"
+ },
+ {
+  "domain": "gamerant.com",
+  "http_status": 404,
+  "status": "rejected",
+  "reason": "products_json_unavailable_and_no_pokemon_store_signals",
+  "failures": 0,
+  "last_checked": "2027-01-02T07:25:11+00:00",
+  "discovery_source": "search"
+ },
+ {
   "domain": "cardvaluepro.com",
   "http_status": 404,
   "status": "rejected",

@@ -1,5 +1,24 @@
 [
  {
+  "domain": "pokeitem.fr",
+  "store_name": "PokéItem",
+  "platform": "magento",
+  "products_endpoint": "https://pokeitem.fr/products.json",
+  "endpoint_working": false,
+  "pokemon_retailer": true,
+  "discovery_source": "search",
+  "http_status": 404,
+  "product_count": 0,
+  "pokemon_product_count": 0,
+  "sealed_product_count": 0,
+  "currency": null,
+  "status": "non_shopify_candidate",
+  "reason": "",
+  "date_discovered": "2027-01-02",
+  "last_checked": "2027-01-02T07:25:07+00:00",
+  "base_url": "https://pokeitem.fr"
+ },
+ {
   "domain": "yellowroseretro.com",
   "store_name": "Yellow Rose Retro &#8211; Yellow Rose Retro Online Store",
   "platform": "woocommerce",
